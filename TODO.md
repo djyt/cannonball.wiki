@@ -9,6 +9,7 @@ ROM LOADING
 - Load ROMs based on CRC32 as opposed to filename to avoid naming problems.
 
 UI
+- Create UI framework, using existing display window, OutRun fonts and graphics etc. 
 - Ability to toggle dipswitches via inbuilt menu.
 - Frame rate options
 - Control calibration options
