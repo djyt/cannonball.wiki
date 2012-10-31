@@ -25,3 +25,12 @@ SDL
 REFACTORING/SOURCE CODE CLEANUP
 - Separate video.cpp further into SDL and emulation based class.
 - Rename oinitengine class to something sensible 
+
+GAME ENGINE
+- Add time trial mode with individual level select.
+- Add ghost racing.
+- Adjust camera y-position. 
+- Load Japanese version track layouts. 
+
+GAME EDITOR
+- Edit track layout in real-time. 
