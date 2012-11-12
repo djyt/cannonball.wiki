@@ -2,6 +2,7 @@ SOUND
 - Integrate MAME's YM2151 chip emulation from MAME.
 - Finish porting Z80 program code.
 - Ability to play WAV/MP3s in place of in-game music.
+- Fix SDL audio stuttering.
 
 ROM LOADING
 - Integrate failure messages with inbuilt display. 
@@ -24,6 +25,7 @@ SDL
 - App Icon
 
 REFACTORING/SOURCE CODE CLEANUP
+- Combine cpp/hpp directories and update CMake files. 
 - Separate video.cpp further into SDL and emulation based class.
 - Rename oinitengine class to something sensible 
 
