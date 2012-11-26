@@ -1,8 +1,8 @@
 SOUND
-- Integrate MAME's YM2151 chip emulation from MAME.
+- DONE: Integrate YM2151 chip emulation from MAME.
 - Finish porting Z80 program code.
 - Ability to play WAV/MP3s in place of in-game music.
-- Fix SDL audio stuttering.
+- DONE: Fix SDL audio stuttering.
 
 ROM LOADING
 - Integrate failure messages with inbuilt display. 
