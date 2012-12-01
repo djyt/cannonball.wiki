@@ -1,13 +1,13 @@
 SOUND
-- DONE: Integrate YM2151 chip emulation from MAME.
-- Finish porting Z80 program code.
 - Ability to play WAV/MP3s in place of in-game music.
+- DONE: Integrate YM2151 chip emulation from MAME.
+- DONE: Finish porting Z80 program code.
 - DONE: Fix SDL audio stuttering.
 
 ROM LOADING
 - Integrate failure messages with inbuilt display. 
-- Implement CRC32 checking on ROMs.
 - Load ROMs based on CRC32 as opposed to filename to avoid naming problems.
+- DONE: Implement CRC32 checking on ROMs.
 
 UI
 - Create UI framework, using existing display window, OutRun fonts and graphics etc. 
@@ -25,9 +25,10 @@ SDL
 - App Icon
 
 REFACTORING/SOURCE CODE CLEANUP
-- Combine cpp/hpp directories and update CMake files. 
 - Separate video.cpp further into SDL and emulation based class.
-- Rename oinitengine class to something sensible 
+- Rename oinitengine class to something sensible
+- Clean up OSprites arrays
+- DONE: Combine cpp/hpp directories and update CMake files. 
 
 GAME ENGINE
 - Add time trial mode with individual level select.
