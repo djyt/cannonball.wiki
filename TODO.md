@@ -26,9 +26,9 @@ UI
 - App Icon
 
 VIDEO
-- Full Screen Option
-- Zoom Modes
-- Stretch Mode
+- DONE: Full Screen Option
+- DONE: Zoom Modes
+- DONE: Stretch Mode
 
 REFACTORING/SOURCE CODE CLEANUP
 - Separate video.cpp further into SDL and emulation based class.
