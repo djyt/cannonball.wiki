@@ -41,7 +41,8 @@ GAME ENGINE
 - Add time trial mode with individual level select.
 - Add ghost racing.
 - Adjust camera y-position. 
-- Load Japanese version track layouts. 
+- Load Japanese version track layouts.
+- Port service mode for completeness. 
 
 GAME EDITOR
 - Edit track layout in real-time. 
