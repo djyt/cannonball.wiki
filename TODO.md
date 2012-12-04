@@ -23,13 +23,12 @@ UI
 - Frame rate options
 - Save/Load/Reset settings
 - Save/Load/Clear Hi-scores
+- App Icon
 
-SDL
+VIDEO
 - Full Screen Option
 - Zoom Modes
-- Joypad Support
-- Analogue Support
-- App Icon
+- Stretch Mode
 
 REFACTORING/SOURCE CODE CLEANUP
 - Separate video.cpp further into SDL and emulation based class.
