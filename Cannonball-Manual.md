@@ -8,7 +8,21 @@ Cannonball is not an emulator; it is a complete rewrite of the original game int
 
 Binaries can be downloaded from [here](http://reassembler.blogspot.co.uk/p/cannonball-open-source-outrun-engine.html).
 
-You will need the OutRun Revision B ROMs. No other set will work. They must be named correctly and placed in the roms subdirectory.
+You will need the OutRun Revision B ROMs. No other set will work. They must be named correctly and placed in the roms subdirectory. Most problems arise from incorrect ROM naming. Run Cannonball from the command line to check there are no errors. 
+
+## Controls
+
+Configurable controls will be coming in a later version.
+
+* Cursors: Steering
+* Z: Accelerate
+* X: Brake
+* Space: Gear Change
+* 5: Insert Coin
+* 1: Start
+* F1: Pause
+* F2: Advance a frame when paused (useful for observing visual problems)
+* F3: Toggle/Freeze timers. (i.e. infinite time)
 
 ## Configuration Options
 
@@ -56,3 +70,15 @@ The traffic setting matches the dip switch setting of the original machine, with
 * 2 = Hard
 * 3 = Very Hard 
 * 4 = No Traffic
+
+**Gear Settings**
+
+Change the gear shift behaviour. Useful to configure based on your target hardware.
+
+* 0 = Manual    (Click to shift, for normal play)
+* 1 = Manual    (Hold to shift, for cabinet play)
+* 2 = Automatic (No need to change gear)
+
+**Advertise Sound**
+
+Play sounds in attract mode. 
