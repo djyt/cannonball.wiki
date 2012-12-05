@@ -1,7 +1,8 @@
-***
-
 Copyright (c) 2012 Chris White.
+
 OutRun is a trademark of the SEGA Corporation. This project is not affiliated with SEGA in any way.
+
+***
 
 ## What is Cannonball?
 
