@@ -16,14 +16,14 @@ CONTROLS
 - DONE: Non-toggling shifter (for driving cabs)
 
 UI
-- Parse XML Config file. 
-  See: http://www.boost.org/doc/libs/1_42_0/doc/html/boost_propertytree/tutorial.html
 - Create UI framework, using existing display window, OutRun fonts and graphics etc. 
 - Ability to toggle dipswitches via inbuilt menu.
 - Frame rate options
 - Save/Load/Reset settings
 - Save/Load/Clear Hi-scores
 - App Icon
+- DONE: Parse XML Config file. 
+  See: http://www.boost.org/doc/libs/1_42_0/doc/html/boost_propertytree/tutorial.html
 
 VIDEO
 - DONE: Full Screen Option
