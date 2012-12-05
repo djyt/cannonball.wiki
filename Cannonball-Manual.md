@@ -1,3 +1,8 @@
+***
+
+Copyright (c) 2012 Chris White.
+OutRun is a trademark of the SEGA Corporation. This project is not affiliated with SEGA in any way.
+
 ## What is Cannonball?
 
 Cannonball is a program which allows you to play an enhanced version of Yu Suzuki's seminal arcade racer, OutRun, on a variety of systems. 
