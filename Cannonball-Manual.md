@@ -10,6 +10,20 @@ Binaries can be downloaded from [here](http://reassembler.blogspot.co.uk/p/canno
 
 You will need the OutRun Revision B ROMs. No other set will work. They must be named correctly and placed in the roms subdirectory. Most problems arise from incorrect ROM naming. Run Cannonball from the command line to check there are no errors. 
 
+## Enhancements
+* 60 FPS Mode
+* [More level objects](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
+* Automatic gear change
+* Cheats (No Traffic, Infinite Time)
+
+## Bug Fixes
+Fixes for bugs present in the original game:
+* [Erroneous shadow fix](http://reassembler.blogspot.co.uk/2012/03/mame-graphics-bug.html)
+* [Sprite zoom fix](http://reassembler.blogspot.co.uk/2012/01/outrun-sprite-zoom-bug.html)
+* Correct millisecond value shown on passing checkpoint
+* [Steering bug](http://reassembler.blogspot.co.uk/2012/03/vroom-vroom.html)
+* Misplaced tile on music selection screen fixed
+
 ## Controls
 
 Configurable controls will be coming in a later version.
