@@ -1,8 +1,3 @@
-Copyright (c) 2012 Chris White.
-
-OutRun is a trademark of the SEGA Corporation. This project is not affiliated with SEGA in any way.
-
-***
 
 ## What is Cannonball?
 
@@ -102,3 +97,10 @@ Change the gear shift behaviour. Useful to configure based on your target hardwa
 **Advertise Sound**
 
 Play sounds in attract mode. 
+
+
+***
+
+Copyright (c) 2012 Chris White.
+
+OutRun is a trademark of the SEGA Corporation. This project is not affiliated with SEGA in any way.
