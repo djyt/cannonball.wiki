@@ -45,3 +45,6 @@ GAME ENGINE
 
 GAME EDITOR
 - Edit track layout in real-time. 
+
+BUILD/PACKAGING
+- Integrate CPack to facilitate build distribution.
