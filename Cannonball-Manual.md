@@ -11,6 +11,7 @@ You will need the OutRun Revision B ROMs. No other set will work. They must be n
 ## Configuration Options
 
 **Frames Per Second**
+
 The frame rate of the original arcade hardware is somewhat confusing. The majority of the game logic, road scrolling and therefore sprite zooming updates at 30fps. However, the horizon scrolls at 60fps. 
 
 Cannonball provides three options:
