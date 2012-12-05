@@ -6,6 +6,8 @@ Cannonball is not an emulator; it is a complete rewrite of the original game int
 
 ## Getting Started
 
+Binaries can be downloaded from [here](http://reassembler.blogspot.co.uk/p/cannonball-open-source-outrun-engine.html).
+
 You will need the OutRun Revision B ROMs. No other set will work. They must be named correctly and placed in the roms subdirectory.
 
 ## Configuration Options
@@ -34,3 +36,23 @@ The image can be stretched to fit the entire screen at the expense of maintainin
 **Windowed Mode**
 
 There is an option to toggle the scale factor. 
+
+**Game Time**
+
+The time setting matches the dip switch setting of the original machine, with the exception of infinite time. The time setting does more than adjust the start time. More details can be found [here](http://reassembler.blogspot.co.uk/2009/11/extend-time.html).
+
+* 0 = Easy      (80 seconds)
+* 1 = Normal    (75 seconds) 
+* 2 = Hard      (72 seconds) 
+* 3 = Very Hard (70 seconds)  
+* 4 = Infinite Time 
+
+**Traffic Difficulty**
+
+The traffic setting matches the dip switch setting of the original machine, with the exception of no traffic. The setting controls the number of traffic objects that can be spawned. This varies on a per-stage basis. More details can be found [here](http://reassembler.blogspot.co.uk/2009/11/extend-time.html).
+
+* 0 = Easy
+* 1 = Normal
+* 2 = Hard
+* 3 = Very Hard 
+* 4 = No Traffic
