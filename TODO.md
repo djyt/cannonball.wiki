@@ -26,6 +26,7 @@ UI
   See: http://www.boost.org/doc/libs/1_42_0/doc/html/boost_propertytree/tutorial.html
 
 VIDEO
+- Investigate a genuine widescreen 16:9 mode, with additional viewing area.
 - DONE: Full Screen Option
 - DONE: Zoom Modes
 - DONE: Stretch Mode
