@@ -12,7 +12,7 @@ You will need the OutRun Revision B ROMs. No other set will work. They must be n
 
 ## Enhancements
 * 60 FPS Mode
-* Widescreen Mode (Not letterboxed, genuinely extend the play area) 
+* Widescreen Mode (Not letterboxed, extend the play area by 25%) 
 * [More level objects](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
 * Automatic gear change
 * Cheats (No Traffic, Infinite Time)
