@@ -8,6 +8,6 @@
 ![Screenshot 2](http://3.bp.blogspot.com/-X4LkKyBWjqI/UM5iUGbEPPI/AAAAAAAAAbg/ZPGflIKFNV8/s1600/widescreen4.png)
 
 | [Blog] (http://reassembler.blogspot.com) |
-[[Docs|Cannonball Manual]] |
+[[Manual|Cannonball Manual]] |
 [Binaries] (http://reassembler.blogspot.co.uk/p/cannonball-open-source-outrun-engine.html) | 
 [[TODO List|TODO]] | 
