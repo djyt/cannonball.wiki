@@ -13,6 +13,7 @@ CONTROLS
 - Control pad
 - Control calibration options/redefinable keys
 - Analog input
+- Vibration
 - DONE: Non-toggling shifter (for driving cabs)
 
 UI
