@@ -22,7 +22,7 @@ UI
 - Frame rate options
 - Save/Load/Reset settings
 - DONE: Save/Load/Clear Hi-scores
-- App Icon
+- DONE: App Icon
 - DONE: Parse XML Config file. 
   See: http://www.boost.org/doc/libs/1_42_0/doc/html/boost_propertytree/tutorial.html
 
