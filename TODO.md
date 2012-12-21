@@ -50,4 +50,4 @@ GAME EDITOR
 - Edit track layout in real-time. 
 
 BUILD/PACKAGING
-- Integrate CPack to facilitate build distribution.
+- Integrate CPack to facilitate build distribution. Ref: http://isiswiki.georgetown.edu/zivy/software/CPackWindowsTutorial/CPackForWindows.html
