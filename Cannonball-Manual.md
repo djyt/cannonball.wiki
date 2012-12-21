@@ -110,6 +110,11 @@ Play sounds in attract mode.
 
 For performance reasons, the original game has a limited number of object slots. On particularly busy levels, like Gateway, all the slots are used. This randomly causes elements from the level to be missing. The broken arches are an example of this. Setting this option fixes this issue. Disable it for the original experience.
 
+This screenshot illustrates the problem on MAME:
+![Screenshot](http://2.bp.blogspot.com/-Lpi7_WvSIVU/TyhetoRL5wI/AAAAAAAAAKo/NoloCOJ3SUw/s1600/0002.png)
+
+More information can be found [here.](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
+
 ***
  
 Copyright (c) 2012 Chris White.
