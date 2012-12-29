@@ -1,6 +1,6 @@
 SOUND
 - Ability to set volume of SFX vs. BGM
-- Ability to play WAV/MP3s in place of in-game music.
+- DONE: Ability to play WAVs in place of in-game music.
 - DONE: Integrate YM2151 chip emulation from MAME.
 - DONE: Finish porting Z80 program code.
 - DONE: Fix SDL audio stuttering.
