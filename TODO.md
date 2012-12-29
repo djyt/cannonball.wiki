@@ -1,4 +1,5 @@
 SOUND
+- Ability to set volume of SFX vs. BGM
 - Ability to play WAV/MP3s in place of in-game music.
 - DONE: Integrate YM2151 chip emulation from MAME.
 - DONE: Finish porting Z80 program code.
@@ -10,17 +11,18 @@ ROM LOADING
 - DONE: Implement CRC32 checking on ROMs.
 
 CONTROLS
-- Control pad
-- Control calibration options/redefinable keys
 - Analog input
+- Force Feedback
 - Vibration
+- DONE: Control pad
+- DONE: Control calibration options/redefinable keys
 - DONE: Non-toggling shifter (for driving cabs)
 
 UI
-- Create UI framework, using existing display window, OutRun fonts and graphics etc. 
-- Ability to toggle dipswitches via inbuilt menu.
-- Frame rate options
-- Save/Load/Reset settings
+- DONE: Save/Load/Reset settings
+- DONE: Frame rate options
+- DONE: Ability to toggle dipswitches via inbuilt menu.
+- DONE: Create UI framework, using existing display window, OutRun fonts and graphics etc. 
 - DONE: Save/Load/Clear Hi-scores
 - DONE: App Icon
 - DONE: Parse XML Config file. 
