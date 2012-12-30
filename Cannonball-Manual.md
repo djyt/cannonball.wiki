@@ -14,6 +14,8 @@ You will need the OutRun Revision B ROMs. No other set will work. They must be n
 * 60 FPS Mode
 * Widescreen Mode (Not letterboxed, extend the play area by 25%) 
 * [More level objects](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
+* Music Configuration
+* High Score Saving
 * Automatic gear change
 * Cheats (No Traffic, Infinite Time)
 
@@ -27,7 +29,9 @@ Fixes for bugs present in the original game:
 
 ## Controls
 
-Configurable controls will be coming in a later version.
+Connect joypads before starting Cannonball. 
+
+The default keys are as follows. You can redefine the keys in the menu. 
 
 * Cursors: Steering
 * Z: Accelerate
@@ -41,7 +45,8 @@ Configurable controls will be coming in a later version.
 
 ## Configuration Options
 
-Currently, configuration is done by editing **config.xml** manually. In the future, there will also be a front-end menu system. 
+Basic configuration is available through the built in interface.
+Advanced configuration is done by editing **config.xml** manually. 
 
 **Frames Per Second**
 
