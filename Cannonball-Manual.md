@@ -42,6 +42,7 @@ The default keys are as follows. You can redefine the keys in the menu.
 * F1: Pause
 * F2: Advance a frame when paused (useful for observing visual problems)
 * F3: Toggle/Freeze timers. (i.e. infinite time)
+* F5: Menu
 
 ## Configuration Options
 
