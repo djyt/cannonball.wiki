@@ -132,7 +132,7 @@ Cannonball can play WAVs instead of using the inbuilt game music. Configure the 
 
 You must edit the config.xml file to configure your audio files. 
 
-Please note, I do not intend to support additional file formats like MP3. This is a decision to avoid bloating the codebase with third party libraries. Convert your files with a free audio editor like [Audacity](http://audacity.sourceforge.net/)
+Please note, I do not intend to support additional file formats like MP3. This is a decision to avoid bloating the codebase with third party libraries. Convert your files with a free audio editor like [Audacity](http://audacity.sourceforge.net/).
 
 ***
  
