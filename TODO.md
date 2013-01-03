@@ -46,7 +46,7 @@ GAME ENGINE
 - Add time trial mode with individual level select.
 - Add ghost racing.
 - Adjust camera y-position. 
-- Load Japanese version track layouts.
+- DONE: Load Japanese version track layouts.
 - Port service mode for completeness.
 - Play tracks in reverse? 
 
