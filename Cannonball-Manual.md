@@ -72,6 +72,8 @@ Extends the play area to widescreen. The internal resolution is set to 398x224, 
 
 You can select between a window and full-screen. The original game runs at 320x224. Scaling beyond this could incur a performance hit on underpowered platforms. 
 
+Video modes are configured in the config.xml file only. 
+
 **Full-Screen Mode**
 
 For full-screen mode, Cannonball retains the existing resolution your monitor is set to and scales the screen appropriately. This is to avoid problems with widescreen LCD monitors stretching lower resolution images. If you run into problems in full-screen mode, change your desktop resolution before starting Cannonball.
