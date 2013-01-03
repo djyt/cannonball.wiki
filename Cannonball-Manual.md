@@ -49,7 +49,7 @@ Analogue controls are simulated with digital controls. For example, when you pre
 ## Configuration Options
 
 Basic configuration is available through the built in interface.
-Advanced configuration is done by editing **config.xml** manually. 
+Advanced configuration is done by editing [config.xml](https://github.com/djyt/cannonball/blob/master/res/config.xml) manually. 
 
 **Frames Per Second**
 
