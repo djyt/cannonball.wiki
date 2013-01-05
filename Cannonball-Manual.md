@@ -145,9 +145,11 @@ More information can be found [here.](http://reassembler.blogspot.co.uk/2012/01/
 
 ## Music Customization
 
-Cannonball can play WAVs instead of using the inbuilt game music. Configure the name of the replacement tracks for full ingame integration! You must edit the config.xml file to setup the confirmation. 
+Cannonball can play WAVs instead of using the inbuilt game music. Configure the name of the replacement tracks for full ingame integration! 
 
 ![Screenshot](http://3.bp.blogspot.com/-zl1uefT_KFk/UN-NkDghETI/AAAAAAAAAc0/ZRgJnLtf1fY/s1600/music_customize.png)
+
+You must edit the config.xml file to configure the music. 
 
 Please note, I do not intend to support additional file formats like MP3. This is a decision to avoid bloating the codebase with third party libraries. Convert your files with a free audio editor like [Audacity](http://audacity.sourceforge.net/).
 
