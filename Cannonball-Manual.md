@@ -13,7 +13,7 @@ You can optionally add the Japanese ROMS for additional courses (found in the ou
 Run Cannonball from the command line to check there are no errors.  
 
 3. Most options can be toggled with the internal menu.  
-However, more fundamental display options must be selected by editing the **config.xml** file. This includes: full-screen mode, scale factors and scanlines. 
+However, more fundamental display options must be configured by editing the **config.xml** file. This includes: full-screen mode, scale factors and scanlines. 
 
 
 ## Enhancements
