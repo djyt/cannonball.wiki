@@ -12,7 +12,7 @@ Cannonball is not an emulator; it is a complete rewrite of the original game int
 You can optionally add the Japanese ROMS for additional courses (found in the outruno set).  
 Run Cannonball from the command line to check there are no errors.  
 
-3. Most options can be toggled with the in-built menu.  
+3. Most options can be toggled with the internal menu.  
 However, more fundamental display options must be selected by editing the **config.xml** file. This includes: full-screen mode, scale factors and scanlines. 
 
 
