@@ -11,13 +11,14 @@ Binaries can be downloaded from [here](http://reassembler.blogspot.co.uk/p/canno
 You will need the OutRun Revision B ROMs. No other set will work. They must be named correctly and placed in the roms subdirectory. Most problems arise from incorrect ROM naming. Run Cannonball from the command line to check there are no errors. 
 
 ## Enhancements
-* 60 FPS Mode
-* Widescreen Mode (Not letterboxed, extend the play area by 25%) 
-* [More level objects](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
-* Music Configuration
+* 60 fps gameplay (smoother than the original game)
+* True widescreen mode (extend the play area by 25%) 
+* Western & Japanese track support
+* Customisable Music
 * High Score Saving
 * Automatic gear change
 * Cheats (No Traffic, Infinite Time)
+* [More level objects](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
 
 ## Bug Fixes
 Fixes for bugs present in the original game:
