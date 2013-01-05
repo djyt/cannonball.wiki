@@ -58,6 +58,32 @@ Analogue controls are simulated with digital controls. For example, when you pre
 Basic configuration is available through the built in interface.
 Advanced configuration is done by editing [config.xml](https://github.com/djyt/cannonball/blob/master/res/config.xml) manually. 
 
+Options only available in the xml file are noted below. 
+
+**Video Modes [xml]**
+
+You can select between a window and full-screen. The original game runs at 320x224. Scaling beyond this could incur a performance hit on underpowered platforms. 
+
+**Full-Screen Mode [xml]**
+
+For full-screen mode, Cannonball retains the existing resolution your monitor is set to and scales the screen appropriately. This is to avoid problems with widescreen LCD monitors stretching lower resolution images. If you run into performance problems in full-screen mode, lower your desktop resolution before starting Cannonball.
+
+The image can be stretched to fit the entire screen at the expense of maintaining the true aspect ratio.
+
+**Windowed Mode [xml]**
+
+There is an option to toggle the scale factor. 
+
+**Scanlines [xml]**
+
+Simulate CRT scanlines. You can select the intensity of the scanlines.
+
+![Screenshot](https://lh5.googleusercontent.com/-mTEZd7VqUUw/UOhBUZPX0uI/AAAAAAAAAd8/qeO14VTkEts/h120/scanlines.png)
+
+In windowed mode, scanlines require a scale factor of 2 or more.  
+Scanlines do not work in full-screen stretch mode.  
+Scanlines may result in some borders around the screen in full-screen mode.
+
 **Frames Per Second**
 
 The frame rate of the original arcade hardware is somewhat confusing. The game logic, road scrolling and therefore sprite zooming updates at 30fps. However, the horizon scrolls at 60fps. 
@@ -74,22 +100,6 @@ Cannonball provides three options:
 Extends the play area to widescreen. The internal resolution is set to 398x224, which is approximately a 16:9 aspect ratio. This means the screen is 25% wider and you get to see more of the game world. There are some things to note about this mode:
 * The music selection screen and course map screen still display in 4:3, due to art limitations.
 * The tilemap x-scroll position is different, to compensate for tilemap wrapping. So the backdrop position will be slightly different to the normal mode.
-
-**Video Modes**
-
-You can select between a window and full-screen. The original game runs at 320x224. Scaling beyond this could incur a performance hit on underpowered platforms. 
-
-Video modes are configured in the config.xml file only. 
-
-**Full-Screen Mode**
-
-For full-screen mode, Cannonball retains the existing resolution your monitor is set to and scales the screen appropriately. This is to avoid problems with widescreen LCD monitors stretching lower resolution images. If you run into problems in full-screen mode, change your desktop resolution before starting Cannonball.
-
-The image can be stretched to fit the entire screen at the expense of maintaining the true aspect ratio.
-
-**Windowed Mode**
-
-There is an option to toggle the scale factor. 
 
 **Game Time**
 
@@ -133,13 +143,11 @@ This screenshot illustrates the problem on MAME:
 
 More information can be found [here.](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
 
-## Music Customization 
+## Music Customization [xml]
 
 Cannonball can play WAVs instead of using the inbuilt game music. Configure the name of the replacement tracks for full ingame integration!
 
 ![Screenshot](http://3.bp.blogspot.com/-zl1uefT_KFk/UN-NkDghETI/AAAAAAAAAc0/ZRgJnLtf1fY/s1600/music_customize.png)
-
-You must edit the config.xml file to configure your audio files. 
 
 Please note, I do not intend to support additional file formats like MP3. This is a decision to avoid bloating the codebase with third party libraries. Convert your files with a free audio editor like [Audacity](http://audacity.sourceforge.net/).
 
