@@ -143,9 +143,9 @@ This screenshot illustrates the problem on MAME:
 
 More information can be found [here.](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
 
-## Music Customization [xml]
+## Music Customization
 
-Cannonball can play WAVs instead of using the inbuilt game music. Configure the name of the replacement tracks for full ingame integration!
+Cannonball can play WAVs instead of using the inbuilt game music. Configure the name of the replacement tracks for full ingame integration! You must edit the config.xml file to setup the confirmation. 
 
 ![Screenshot](http://3.bp.blogspot.com/-zl1uefT_KFk/UN-NkDghETI/AAAAAAAAAc0/ZRgJnLtf1fY/s1600/music_customize.png)
 
