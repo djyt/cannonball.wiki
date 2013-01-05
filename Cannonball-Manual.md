@@ -8,7 +8,11 @@ Cannonball is not an emulator; it is a complete rewrite of the original game int
 
 Binaries can be downloaded from [here](http://reassembler.blogspot.co.uk/p/cannonball-open-source-outrun-engine.html).
 
-You will need the OutRun Revision B ROMs. No other set will work. They must be named correctly and placed in the roms subdirectory. Most problems arise from incorrect ROM naming. Run Cannonball from the command line to check there are no errors. 
+You will need the OutRun Revision B ROMs. They must be named correctly and placed in the roms subdirectory. Most problems arise from incorrect ROM naming. 
+
+You can optionally add the Japanese ROMS for additional courses (found in the outruno set).
+
+Run Cannonball from the command line to check there are no errors. 
 
 ## Enhancements
 * 60 fps gameplay (smoother than the original game)
