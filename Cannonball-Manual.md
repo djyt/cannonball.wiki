@@ -151,7 +151,7 @@ This selection of tracks is less polished; Coconut Beach is nowhere near as rich
 
 However, it's great to see the evolution of the track design between versions. And Gateway has some cool twists and turns that were removed due to it becoming an easier stage in the Western version. 
 
-![World Map](https://lh3.googleusercontent.com/-SxC6qiCOaMQ/S8N-OHV7l4I/AAAAAAAAABM/g8_IiGoWcPM/h120/0014.png)![Jap Map](https://lh5.googleusercontent.com/-zFk8adRDjRs/S8N-R2-y9UI/AAAAAAAAABU/b3gHC6yykGA/h120/0005.png)
+![World Map](http://3.bp.blogspot.com/_G8-NchROEFI/S8N-R2-y9UI/AAAAAAAAABU/D0tkCXwcMas/s1600/0005.png)![Jap Map](http://1.bp.blogspot.com/_G8-NchROEFI/S8N-OHV7l4I/AAAAAAAAABM/hpdaRoK1JKc/s1600/0014.png)
 
 Japanese tracks can be selected using the internal menu. Note that each set of tracks has its own high score table.
 
