@@ -78,7 +78,7 @@ There is an option to toggle the scale factor.
 
 Simulate CRT scanlines. You can select the intensity of the scanlines.
 
-![Screenshot](https://lh5.googleusercontent.com/-mTEZd7VqUUw/UOhBUZPX0uI/AAAAAAAAAd8/qeO14VTkEts/h120/scanlines.png)
+![Screenshot](http://3.bp.blogspot.com/-mTEZd7VqUUw/UOhBUZPX0uI/AAAAAAAAAd8/qeO14VTkEts/s1600/scanlines.png)
 
 In windowed mode, scanlines require a scale factor of 2 or more.  
 Scanlines do not work in full-screen stretch mode.  
@@ -167,6 +167,6 @@ Please note, I do not intend to support additional file formats like MP3. This i
 
 ***
  
-Copyright (c) 2012 Chris White.
+Copyright (c) 2012-2013 Chris White.
 
 OutRun is a trademark of the SEGA Corporation. This project is not affiliated with SEGA in any way.
