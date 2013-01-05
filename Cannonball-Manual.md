@@ -143,6 +143,18 @@ This screenshot illustrates the problem on MAME:
 
 More information can be found [here.](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
 
+## Japanese Courses
+
+The original Japanese release of OutRun had different track layouts to the final Western release. Overall, the game is tougher with sharper unforgiving hills, and more aggressive turns. 
+
+This selection of tracks is less polished; Coconut Beach is nowhere near as rich in terms of design and the overall difficulty curve doesn't feel as good. 
+
+However, it's great to see the evolution of the track design between versions. And Gateway has some cool twists and turns that were removed due to it becoming an easier stage in the Western version. 
+
+![World Map](https://lh3.googleusercontent.com/-SxC6qiCOaMQ/S8N-OHV7l4I/AAAAAAAAABM/g8_IiGoWcPM/h120/0014.png)![Jap Map](https://lh5.googleusercontent.com/-zFk8adRDjRs/S8N-R2-y9UI/AAAAAAAAABU/b3gHC6yykGA/h120/0005.png)
+
+Japanese tracks can be selected using the internal menu. Note that each set of tracks has its own high score table.
+
 ## Music Customization
 
 Cannonball can play WAVs instead of using the inbuilt game music. Configure the name of the replacement tracks for full ingame integration! 
