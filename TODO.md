@@ -30,7 +30,7 @@ UI
 
 VIDEO
 - Filters. Ref: http://www.reenigne.org/blog/ntsc-hacking/
-- Scanlines. 
+- DONE: Scanlines. 
 - DONE: Investigate a genuine widescreen 16:9 mode, with additional viewing area.
 - DONE: Full Screen Option
 - DONE: Zoom Modes
@@ -46,9 +46,9 @@ GAME ENGINE
 - Add time trial mode with individual level select.
 - Add ghost racing.
 - Adjust camera y-position. 
-- DONE: Load Japanese version track layouts.
 - Port service mode for completeness.
 - Play tracks in reverse? 
+- DONE: Load Japanese version track layouts.
 
 GAME EDITOR
 - Edit track layout in real-time. 
