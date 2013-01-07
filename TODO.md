@@ -12,7 +12,7 @@ ROM LOADING
 
 CONTROLS
 - Analog input
-- Force Feedback
+- Force Feedback [Ref1](http://askubuntu.com/questions/235297/when-will-the-sdl-1-3-libraries-be-available-implementing-force-feedback-or-h) [SDL 1.3 Docs](http://www.libsdl.org/tmp/SDL-1.3-docs/SDL__haptic_8h.html#_details)
 - Vibration
 - DONE: Control pad
 - DONE: Control calibration options/redefinable keys
