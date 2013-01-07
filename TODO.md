@@ -29,7 +29,7 @@ UI
   See: http://www.boost.org/doc/libs/1_42_0/doc/html/boost_propertytree/tutorial.html
 
 VIDEO
-- Filters. Ref: http://www.reenigne.org/blog/ntsc-hacking/
+- Higher Resolution Video Mode.
 - DONE: Scanlines. 
 - DONE: Investigate a genuine widescreen 16:9 mode, with additional viewing area.
 - DONE: Full Screen Option
