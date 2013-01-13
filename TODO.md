@@ -43,7 +43,7 @@ REFACTORING/SOURCE CODE CLEANUP
 - DONE: Combine cpp/hpp directories and update CMake files. 
 
 GAME ENGINE
-- Add time trial mode with individual level select.
+- DONE: Add time trial mode with individual level select.
 - Add ghost racing.
 - Adjust camera y-position. 
 - Port service mode for completeness.
