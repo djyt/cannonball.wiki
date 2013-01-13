@@ -18,7 +18,8 @@ However, more fundamental display options must be configured by editing the **co
 
 ## Enhancements
 * 60 fps gameplay (smoother than the original game)
-* True widescreen mode (extend the play area by 25%) 
+* True widescreen mode (extend the play area by 25%)
+* Time Trial Mode
 * Western & Japanese track support
 * Customisable Music
 * High Score Saving
@@ -142,6 +143,14 @@ This screenshot illustrates the problem on MAME:
 ![Screenshot](http://2.bp.blogspot.com/-Lpi7_WvSIVU/TyhetoRL5wI/AAAAAAAAAKo/NoloCOJ3SUw/s1600/0002.png)
 
 More information can be found [here.](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
+
+## Time Trial Mode
+
+![screenshot](http://3.bp.blogspot.com/-ELD1YYPTb1w/UPL0S9pnV6I/AAAAAAAAAgA/1YLygdUemh0/s1600/Image9.png)
+
+This is a new game mode that allows you to compete for a best time on any of the 15 tracks.
+
+More details can be found [here.](http://reassembler.blogspot.co.uk/2013/01/cannonball-015-time-trial-mode.html)
 
 ## Japanese Courses
 
