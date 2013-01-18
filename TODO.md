@@ -30,6 +30,7 @@ UI
 
 VIDEO
 - Higher Resolution Video Mode.
+- xBR style filter. 
 - DONE: Scanlines. 
 - DONE: Investigate a genuine widescreen 16:9 mode, with additional viewing area.
 - DONE: Full Screen Option
@@ -44,6 +45,7 @@ REFACTORING/SOURCE CODE CLEANUP
 
 GAME ENGINE
 - DONE: Add time trial mode with individual level select.
+- Ability to play prototype Coconut Beach. 
 - Add ghost racing.
 - Adjust camera y-position. 
 - Port service mode for completeness.
