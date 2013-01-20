@@ -19,8 +19,9 @@ However, more fundamental display options must be configured by editing the **co
 ## Enhancements
 * 60 fps gameplay (smoother than the original game)
 * True widescreen mode (extend the play area by 25%)
+* High Resolution mode (improves sprite scaling)
 * Time Trial Mode
-* Western & Japanese track support
+* Western, Japanese & prototype track support
 * Customisable Music
 * High Score Saving
 * Automatic gear change
