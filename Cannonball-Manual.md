@@ -72,7 +72,15 @@ The image can be stretched to fit the entire screen at the expense of maintainin
 
 **Windowed Mode**
 
-There is an option to toggle the scale factor. 
+There is an option to toggle the scale factor.
+
+**Hi Res Mode**
+
+![screenshot](http://2.bp.blogspot.com/-kV0N19zq2OM/UPxKRfseaHI/AAAAAAAAAhg/CO3NEMbaHzc/s1600/hires_mode.png)
+
+The original game ran at 320x224. This mode doubles that resolution to 640x448. However, rather than simply doubling up the display, the sprites and road are rendered at a higher resolution where possible. 
+
+More details can be found [here](http://reassembler.blogspot.co.uk/2013/01/cannonball-016-high-resolution-mode.html).
 
 **Scanlines**
 
