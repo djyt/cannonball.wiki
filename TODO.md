@@ -29,8 +29,8 @@ UI
   See: http://www.boost.org/doc/libs/1_42_0/doc/html/boost_propertytree/tutorial.html
 
 VIDEO
-- Higher Resolution Video Mode.
 - xBR style filter. 
+- DONE: Higher Resolution Video Mode.
 - DONE: Scanlines. 
 - DONE: Investigate a genuine widescreen 16:9 mode, with additional viewing area.
 - DONE: Full Screen Option
@@ -44,16 +44,18 @@ REFACTORING/SOURCE CODE CLEANUP
 - DONE: Combine cpp/hpp directories and update CMake files. 
 
 GAME ENGINE
-- DONE: Add time trial mode with individual level select.
-- Ability to play prototype Coconut Beach. 
 - Add ghost racing.
 - Adjust camera y-position. 
 - Port service mode for completeness.
 - Play tracks in reverse? 
 - DONE: Load Japanese version track layouts.
+- DONE: Add time trial mode with individual level select.
+- DONE: Ability to play prototype Coconut Beach. 
 
 GAME EDITOR
-- Edit track layout in real-time. 
+- Edit track layout in real-time.
+- Save and Load tracks to external files.
+- Convert ROM based tracks to new format. 
 
 BUILD/PACKAGING
 - Integrate CPack to facilitate build distribution. Ref: http://isiswiki.georgetown.edu/zivy/software/CPackWindowsTutorial/CPackForWindows.html
