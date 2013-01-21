@@ -21,7 +21,7 @@ Some advanced options, like music configuration, must be configured by editing t
 * True widescreen mode (extend the play area by 25%)
 * High Resolution mode (improves sprite scaling)
 * Time Trial Mode
-* Western, Japanese & prototype track support
+* Western, Japanese & [Prototype Track Support](http://reassembler.blogspot.co.uk/2013/01/unused-prototype-coconut-beach-track.html)
 * Customisable Music
 * High Score Saving
 * Automatic gear change
