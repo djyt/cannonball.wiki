@@ -23,7 +23,7 @@ When creating Cannonball, my focus was on accuracy and ensuring the engine was a
 Having said that, it is both extendible (as evidenced by the new features) and portable. And these were two of my initial goals.
 
 So what is actually ported?
-* The Master CPU Code. (68000 Assembler) 
+* The Master CPU Code. (68000 Assembler)  
 Currently missing is the service mode, some code related to coin inputs. vibration and motor code. 
 * The Road CPU Code. (68000 Assembler)
 * The Sound CPU Code. (Z80 Assembler)
