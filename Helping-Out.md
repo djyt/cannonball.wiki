@@ -11,7 +11,7 @@ Older versions are tagged, in case you want to revert to an older version of the
 
 The **develop** branch contains work in progress. It may not be stable, it may not run, it may not compile. 
 
-I review all code that ends up back in the main codebase. You can send me code as a git patch, and I will integrate as necessary. If you have a better proposal, let's discuss. 
+I review all code before including it in the main codebase. You can send me code as a [git patch](https://ariejan.net/2009/10/26/how-to-create-and-apply-a-patch-with-git), and I will integrate as necessary. If you have a better proposal, let's discuss. 
 
 
 ## About The Codebase
@@ -37,3 +37,7 @@ Graphics, music, samples, large lookup tables and level data are read from the o
 If you're simply porting Cannonball, you shouldn't need any knowledge of the original codebase in the engine subdirectory. It can hopefully act as a black box that simply works. 
 
 Where possible, I like to avoid **#ifdef SOME_PLATFORM** statements in the code. This soon gets unwieldy. Instead, I would rather encapsulate platform specific code in unique classes. Hopefully, if your target platform supports SDL, the changes should be minimal.
+
+## Coding Standards
+
+* Please ensure that any new code is formatted with 4 space characters as the indent.
