@@ -6,7 +6,7 @@ I can be e-mailed here: ![E-Mail](http://www.javagear.co.uk/images/email.png)
 
 ## Contributing Code
 
-The **master** branch always contains the latest released version of Cannonball.  
+The **master** branch contains the latest released version of Cannonball.  
 Older versions are tagged, in case you want to revert to an older version of the codebase. 
 
 The **develop** branch contains work in progress. It may not be stable, it may not run, it may not compile. 
@@ -16,12 +16,19 @@ I review all code that ends up back in the main codebase. You can send me code a
 
 ## About The Codebase
 
-The original OutRun code has been ported from 68000 assembler. That codebase, like many games of its era, is not particularly clean or well structured. 
+The original OutRun code has been ported from the original 68000 assembly. I spent over three years reverse engineering, commenting and finally porting the codebase. That codebase, like many games of its era, is not particularly clean or well structured. 
 
 When creating Cannonball, my focus was on accuracy and ensuring the engine was a true representation of the original game. As such, the ported C++ code isn't particularly well structured or object orientated either. This is something I hope to resolve over time (albeit slowly). 
 
-Having said that, it is both extendible (as evidenced by the new feature) and portable. And these were two of my initial goals.
+Having said that, it is both extendible (as evidenced by the new features) and portable. And these were two of my initial goals.
 
+So what is actually ported?
+* The Master CPU Code. (68000 Assembler) 
+Currently missing is the service mode, some code related to coin inputs. vibration and motor code. 
+* The Road CPU Code. (68000 Assembler)
+* The Sound CPU Code. (Z80 Assembler)
+
+Video and Audio hardware is currently emulated with modified and extended code derived from MAME. 
 
 ## Creating Ports 
 
