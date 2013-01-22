@@ -28,8 +28,10 @@ Currently missing is the service mode, some code related to coin inputs. vibrati
 * The Road CPU Code. (68000 Assembler)
 * The Sound CPU Code. (Z80 Assembler)
 
-Video and Audio hardware is currently emulated with modified and extended code derived from MAME. 
+Video and Audio hardware is currently emulated with modified and extended code derived from MAME.
 
 ## Creating Ports 
+
+If you're simply porting Cannonball, you shouldn't need any knowledge of the original codebase in the engine subdirectory. It can hopefully act as a black box that simply works. 
 
 Where possible, I like to avoid **#ifdef SOME_PLATFORM** statements in the code. This soon gets unwieldy. Instead, I would rather encapsulate platform specific code in unique classes. Hopefully, if your target platform supports SDL, the changes should be minimal. 
