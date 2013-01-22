@@ -24,7 +24,7 @@ Having said that, it is both extendible (as evidenced by the new features) and p
 
 So what is actually ported?
 * The Master CPU Code. (68000 Assembler)  
-Currently missing is the service mode, some code related to coin inputs. vibration and motor code. 
+Currently missing is the service mode, some code related to coin inputs, vibration and motor code. 
 * The Road CPU Code. (68000 Assembler)
 * The Sound CPU Code. (Z80 Assembler)
 
