@@ -18,7 +18,7 @@ I review all code that ends up back in the main codebase. You can send me code a
 
 The original OutRun code has been ported from the original 68000 assembly. I spent over three years reverse engineering, commenting and finally porting the codebase. That codebase, like many games of its era, is not particularly clean or well structured. 
 
-When creating Cannonball, my focus was on accuracy and ensuring the engine was a true representation of the original game. As such, the ported C++ code isn't particularly well structured or object orientated either. This is something I hope to resolve over time (albeit slowly). 
+When creating Cannonball, my focus was on accuracy and ensuring the engine was a true representation of the original game. I want Cannonball to be the definite version of OutRun. As such, the ported C++ code isn't particularly well structured or object orientated either. This is something I hope to resolve over time (albeit slowly). 
 
 Having said that, it is both extendible (as evidenced by the new features) and portable. And these were two of my initial goals.
 
@@ -29,6 +29,8 @@ Currently missing is the service mode, some code related to coin inputs. vibrati
 * The Sound CPU Code. (Z80 Assembler)
 
 Video and Audio hardware is currently emulated with modified and extended code derived from MAME.
+
+Graphics, music, samples, large lookup tables and level data are read from the original ROM files. These are not included with Cannonball and must be provided by the end user as dictated by the license. 
 
 ## Creating Ports 
 
