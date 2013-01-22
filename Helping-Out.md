@@ -4,7 +4,7 @@ I would be delighted to help and support you with attempts to port Cannonball to
 I can be e-mailed here: ![E-Mail](http://www.javagear.co.uk/images/email.png)
 
 
-## Contributing Code
+## Git Branches
 
 The **master** branch contains the latest released version of Cannonball.  
 Older versions are tagged, in case you want to revert to an older version of the codebase. 
