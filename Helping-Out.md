@@ -16,7 +16,7 @@ I review all code that ends up back in the main codebase. You can send me code a
 
 ## About The Codebase
 
-The original OutRun code has been ported from the original 68000 assembly. I spent over three years reverse engineering, commenting and finally porting the codebase. That codebase, like many games of its era, is not particularly clean or well structured. 
+The original OutRun code has been ported from the original assembly. I spent over three years reverse engineering, commenting and finally porting the codebase. You can read the gruelling history on the blog. That codebase, like many games of its era, is not particularly clean or well structured. 
 
 I want Cannonball to be the definite version of OutRun. When creating Cannonball, my focus was on accuracy and ensuring the engine was a true representation of the original game. As such, the ported C++ code isn't particularly well structured or object orientated either. This is something I hope to resolve over time (albeit slowly). 
 
