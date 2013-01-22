@@ -18,7 +18,7 @@ I review all code that ends up back in the main codebase. You can send me code a
 
 The original OutRun code has been ported from 68000 assembler. That codebase, like many games of its era, is not particularly clean or well structured. 
 
-When creating Cannonball, my focus was on accuracy and ensuring the engine was a true representation of the original game. As such, the C++ code isn't particularly well structured or object orientated either. This is something I hope to resolve over time (albeit slowly). 
+When creating Cannonball, my focus was on accuracy and ensuring the engine was a true representation of the original game. As such, the ported C++ code isn't particularly well structured or object orientated either. This is something I hope to resolve over time (albeit slowly). 
 
 Having said that, it is both extendible (as evidenced by the new feature) and portable. And these were two of my initial goals.
 
