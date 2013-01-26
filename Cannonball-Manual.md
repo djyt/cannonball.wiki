@@ -54,9 +54,9 @@ The default keys are as follows. You can redefine the keys in the menu.
 * F3: Toggle/Freeze timers. (i.e. infinite time)
 * F5: Menu
 
-Analogue controls are simulated with digital controls. For example, when you press the left key it takes a second or so until the steering wheel is actually at the hard-left position. You can adjust this speed in the settings to make the controls more responsive (or twitchy if you like!) 
+Analog controls are simulated with digital controls. For example, when you press the left key it takes a second or so until the steering wheel is actually at the hard-left position. You can adjust this speed in the settings to make the controls more responsive (or twitchy if you like!) 
 
-Cannonball also works with analog controllers including racing wheels and pedals.
+Cannonball can also work with analog controllers including racing wheels and pedals.
 
 You can enable analog controls in the Settings -> Controls menu. You should also redefine the gamepad buttons accordingly for start/coin in etc.
 
