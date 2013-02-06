@@ -11,7 +11,7 @@ ROM LOADING
 - DONE: Implement CRC32 checking on ROMs.
 
 CONTROLS
-- Force Feedback [Ref1](http://askubuntu.com/questions/235297/when-will-the-sdl-1-3-libraries-be-available-implementing-force-feedback-or-h) [SDL 1.3 Docs](http://www.libsdl.org/tmp/SDL-1.3-docs/SDL__haptic_8h.html#_details)
+- Force Feedback [Ref1](http://askubuntu.com/questions/235297/when-will-the-sdl-1-3-libraries-be-available-implementing-force-feedback-or-h) [SDL 1.3 Docs](http://www.libsdl.org/tmp/SDL-1.3-docs/SDL__haptic_8h.html#_details) [DirectX API](http://msdn.microsoft.com/en-us/library/windows/desktop/ee417563%28v=vs.85%29.aspx)
 - Vibration
 - DONE: Analog input
 - DONE: Control pad
