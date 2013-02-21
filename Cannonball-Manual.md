@@ -13,7 +13,7 @@ You can optionally add the Japanese ROMS for additional courses (found in the ou
 Run Cannonball from the command line to check there are no errors.  
 
 3. Most options can be toggled with the internal menu.  
-Some advanced options, like music configuration, must be configured by editing the **config.xml** file. 
+Some advanced options, like force feedback and music configuration, must be configured by editing the **config.xml** file. 
 
 
 ## Enhancements
