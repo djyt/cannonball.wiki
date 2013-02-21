@@ -25,6 +25,7 @@ Some advanced options, like music configuration, must be configured by editing t
 * Customisable Music
 * High Score Saving
 * Analog and Digital Controllers Supported
+* Force Feedback / Haptic Support (Windows Only)
 * Automatic gear change
 * Cheats (No Traffic, Infinite Time)
 * [More level objects](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
