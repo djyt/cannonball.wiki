@@ -79,11 +79,9 @@ Firstly, some background; the original OutRun arcade machines provide feedback i
 
 * The **deluxe sitdown** is different yet again. The steering wheel is not connected to a motor mechanism at all. Instead, the entire unit rolls left and right based on your cornering speed, driving off-road and crashing. 
 
-On all machines, the wheel is centred by a couple of strong springs. 
+On all machines, the wheel is centred by a pair of strong springs. 
 
-Therefore, there is no standard way of bringing force feedback to Cannonball as the original machines all offered a different experience. 
-
-Cannonball ports the deluxe sitdown motor code. Instead of connecting it to a giant moving seat, the forces are channelled directly to the wheel. This results in appropriate forces as you corner and vibrations when you crash. Just bear in mind that the codebase was not intended to be used in this way, so the results may not be perfect. And the benefits of force feedback will vary depending on your hardware and configuration options.
+Cannonball ports the deluxe sitdown motor code. Instead of connecting it to a giant moving seat, the forces are channelled directly to the wheel. This results in both appropriate cornering forces and vibrations on impact. The codebase was not intended to be used in this way, so the results may not be perfect. And the benefits of force feedback will vary depending on your hardware and configuration options.
 
 Force Feedback is one of the more complex areas of Cannonball to configure correctly. Here is what you need to do:
 
@@ -95,7 +93,7 @@ Force Feedback is one of the more complex areas of Cannonball to configure corre
 6. If the forces appear to be in the wrong direction, you should make both the max_force and min_force negative.
 7. Cannonball sends up to 30 commands per second to the hardware. Adjusting the **force_duration** will alter the length of each of these commands. The value is 1/force_duration seconds. So raising this value shortens the length of each effect.
 
-Unfortunately, due to the range of hardware on the market it's impossible to say how the experience will differ. Start by trying the default settings and make adjustments as necessary. 
+Unfortunately, due to the range of hardware on the market it's impossible to say how the experience will differ. Start by using the default settings and make adjustments as necessary. 
 
 If the wheel rocks left and right whilst driving normally, lower the zone and/or lower the min_force setting. 
 
