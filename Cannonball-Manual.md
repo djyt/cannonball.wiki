@@ -95,9 +95,9 @@ Force Feedback is one of the more complex areas of Cannonball to configure corre
 6. If the forces appear to be in the wrong direction, you should make both the max_force and min_force negative.
 7. Cannonball sends up to 30 commands per second to the hardware. Adjusting the **force_duration** will alter the length of each of these commands. The value is 1/force_duration seconds. So raising this value shortens the length of each effect.
 
-Unfortunately, due to the range of hardware on the market it's impossible to say how the experience will differ. For a Logitech MOMO wheel, try the default settings and see how you get on. 
+Unfortunately, due to the range of hardware on the market it's impossible to say how the experience will differ. Start by trying the default settings and make adjustments as necessary. 
 
-If you find your wheel rocking left and right whilst driving, lower the zone and/or lower the min_force setting. 
+If the wheel rocks left and right whilst driving normally, lower the zone and/or lower the min_force setting. 
 
 ## Configuration Options
 
