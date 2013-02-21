@@ -94,7 +94,7 @@ Force Feedback is one of the more complex areas of Cannonball to configure corre
 
 Unfortunately, due to the range of hardware on the market it's impossible to say how the experience will differ. For a Logitech MOMO wheel, try the default settings and see how you get on. 
 
-If you find your wheel rocking left and right whilst driving, increase the zone and/or lower the min_force setting. 
+If you find your wheel rocking left and right whilst driving, lower the zone and/or lower the min_force setting. 
 
 ## Configuration Options
 
