@@ -64,6 +64,24 @@ There are a few advanced options you might need to edit in the config.xml file. 
 
 There is a further setting to denote how much of the turning circle of your wheel should be used. For example, I personally prefer tighter steering, so turning 50% left is in fact a hard left.
 
+## Force Feedback
+
+Cannonball provides support for force feedback devices on Windows only. 
+
+Firstly, some background; the original OutRun arcade machines provide feedback in three ways:
+
+* The **mini-upright** offers the most basic feedback. During a crash, or when driving off-road, the end of the steering column is struck repeatedly. This causes the wheel to vibrate outwards in a crude manner.
+
+* The **deluxe upright** is somewhat more sophisticated. The steering assembly is mounted on a moveable layer. This layer, and therefore the steering column, is shifted left and right at varying speeds by a motor. 
+
+* The **deluxe sitdown** is different yet again. The steering wheel is not connected to a motor mechanism at all. Instead, the entire unit rolls left and right based on your cornering speed, driving off-road and crashing. 
+
+On all machines, the wheel is centred by a couple of strong springs. 
+
+Therefore, there is no standard way of bringing force feedback to Cannonball as the original machines all offered a different experience. 
+
+Cannonball ports the deluxe sitdown motor code. Instead of connecting it to a giant moving seat, the forces are channelled directly to the wheel. This results in appropriate forces as you corner and vibrations when you crash. Just bear in mind that the codebase was not intended to be used in this way, so the results may not be perfect. And the benefits of force feedback will vary depending on your hardware and configuration options. 
+
 ## Configuration Options
 
 Basic configuration is available through the built in interface.
