@@ -37,7 +37,7 @@ Fixes for bugs present in the original game:
 * [Steering bug](http://reassembler.blogspot.co.uk/2012/03/vroom-vroom.html)
 * Misplaced tile on music selection screen fixed
 
-## Controls
+## Digital Controls
 
 Connect joypads, steering wheels and pedals before starting Cannonball. 
 
@@ -56,13 +56,15 @@ The default keys are as follows. You can redefine the keys in the menu.
 
 Analog controls are simulated with digital controls. For example, when you press the left key it takes a second or so until the steering wheel is actually at the hard-left position. You can adjust this speed in the settings to make the controls more responsive (or twitchy if you like!) 
 
+## Analog Controls
+
 Cannonball can also work with analog controllers including racing wheels and pedals.
 
 You can enable analog controls in the Settings -> Controls menu. You should also redefine the gamepad buttons accordingly for start/coin in etc.
 
 There are a few advanced options you might need to edit in the config.xml file. These include which axis the steering and pedals are mapped to. You should be able to check this using the driver software provided with your wheel. Ensure that each control is configured to be on a separate axis in your driver software.
 
-There is a further setting to denote how much of the turning circle of your wheel should be used. For example, I personally prefer tighter steering, so turning 50% left is in fact a hard left.
+There is a further **zone** setting to denote how much of the turning circle of your wheel should be used. For example, I personally prefer tighter steering, so turning 50% left is in fact a hard left.
 
 ## Force Feedback
 
