@@ -80,7 +80,17 @@ On all machines, the wheel is centred by a couple of strong springs.
 
 Therefore, there is no standard way of bringing force feedback to Cannonball as the original machines all offered a different experience. 
 
-Cannonball ports the deluxe sitdown motor code. Instead of connecting it to a giant moving seat, the forces are channelled directly to the wheel. This results in appropriate forces as you corner and vibrations when you crash. Just bear in mind that the codebase was not intended to be used in this way, so the results may not be perfect. And the benefits of force feedback will vary depending on your hardware and configuration options. 
+Cannonball ports the deluxe sitdown motor code. Instead of connecting it to a giant moving seat, the forces are channelled directly to the wheel. This results in appropriate forces as you corner and vibrations when you crash. Just bear in mind that the codebase was not intended to be used in this way, so the results may not be perfect. And the benefits of force feedback will vary depending on your hardware and configuration options.
+
+Force Feedback is one of the more complex areas of Cannonball to configure correctly. Here is what you need to do:
+
+1. Open the **config.xml** file to make these changes. 
+2. Enable analog controls and ensure your analog wheel works fine in Cannonball without feedback. I would suggest setting the **zone** to a minimum to use most of your wheel's turning circle, presuming your wheel has around 270 degrees of movement. 
+3. Set haptic enabled to "1".
+4. Experiment with **max_force** to set the maximum force sent to the wheel. If the force feels too strong, lower this value. The value should be between 0 and 10,000.
+5. Experiment with **min_force** to set the weakest force sent to the wheel. Cannonball sends a range of strengths to the wheel, so you can scale the range appropriately with this setting. The value should be between 0 and max_force.
+6. If the forces appear to be in the wrong direction, you should make both the max_force and min_force negative.
+7. Cannonball sends up to 30 commands per second to the hardware. Adjusting the **force_duration** will alter the length of each of these commands. The value is 1/force_duration seconds. So raising this value shortens the length of each effect.
 
 ## Configuration Options
 
