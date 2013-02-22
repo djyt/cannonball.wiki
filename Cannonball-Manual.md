@@ -63,9 +63,9 @@ Cannonball can also work with analog controllers including racing wheels and ped
 
 You can enable analog controls in the Settings -> Controls menu. You should also redefine the gamepad buttons accordingly for start/coin in etc.
 
-There are a few advanced options you might need to edit in the config.xml file. These include which axis the steering and pedals are mapped to. You should be able to check this using the driver software provided with your wheel. Ensure that each control is configured to be on a separate axis in your driver software.
+There are a few advanced options you might need to edit in the config.xml file. These include which axis the steering and pedals are mapped to. You should be able to check this using the driver software provided with your wheel. It is recommended that each control is mapped to a **separate axis** in your driver software. However, there is limited **split axis** support. To enable this, simply configure both the brake and accelerator to be on the same axis. 
 
-There is a further **zone** setting to denote how much of the turning circle of your wheel should be used. For example, I personally prefer tighter steering, so turning 50% left is in fact a hard left.
+There is a further **zone** setting to denote how much of the turning circle of your wheel should be used. Increasing this value from 0 means less of the turning circle of your wheel will be used. This results in tighter steering.
 
 ## Force Feedback
 
