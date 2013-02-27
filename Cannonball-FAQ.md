@@ -1,14 +1,14 @@
 ### I found a bug!
 
-Please report it [here](https://github.com/djyt/cannonball/issues). Please check that it isn't already reported first, or covered in this FAQ.
+Please report it [here](https://github.com/djyt/cannonball/issues). Please check that it isn't already reported, or covered in this FAQ first.
 
 ### Cannonball is slow in full-screen mode!
 
-**Solution:** Lower your desktop resolution before starting Cannonball. 
+Lower your desktop resolution before starting Cannonball. 
 
 ### Why is the screen bordered when I use scanlines?
 
-**Short Answer:** The screen must be scaled by an integer to ensure even scanline placement. 
+The screen must be scaled by an integer to ensure even scanline placement. 
 Other emulators suffer from similar issues. 
 
 Read this [forum thread](http://board.byuu.org/viewtopic.php?f=3&t=517&start=0) for more info.
@@ -17,6 +17,4 @@ Read this [forum thread](http://board.byuu.org/viewtopic.php?f=3&t=517&start=0) 
 
 Maybe. Some of the best ideas have come from the community. 
 
-However, as this is a hobby project, I tend to be somewhat selfish in how I spend my time on it. It's how I stay interested. However, the source code is available so there's nothing to stop anyone making basic changes. 
-
-
+However, as this is a hobby project, I tend to be somewhat selfish in how I spend my time on it. It's how I stay interested. However, the source code is available so there's nothing to stop anyone making basic changes.
