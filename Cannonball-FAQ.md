@@ -2,6 +2,12 @@
 
 Please report it [here](https://github.com/djyt/cannonball/issues). Please check that it isn't already reported, or covered in this FAQ first.
 
+### Can you implement feature X?
+
+Maybe. Some of the best ideas have come from the community. 
+
+However, as this is a hobby project, I tend to be somewhat selfish in how I spend my time on it. It's how I stay interested. However, the source code is available so there's nothing to stop anyone making basic changes.
+
 ### Cannonball is slow in full-screen mode!
 
 Lower your desktop resolution before starting Cannonball. 
@@ -12,9 +18,3 @@ The screen must be scaled by an integer to ensure even scanline placement.
 Other emulators suffer from similar issues. 
 
 Read this [forum thread](http://board.byuu.org/viewtopic.php?f=3&t=517&start=0) for more info.
-
-### Can you implement feature X?
-
-Maybe. Some of the best ideas have come from the community. 
-
-However, as this is a hobby project, I tend to be somewhat selfish in how I spend my time on it. It's how I stay interested. However, the source code is available so there's nothing to stop anyone making basic changes.
