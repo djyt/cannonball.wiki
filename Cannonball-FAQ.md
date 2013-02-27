@@ -10,6 +10,7 @@ Please report it [here](https://github.com/djyt/cannonball/issues). Please check
 
 **Short Answer:** The screen must be scaled by an integer to ensure even scanline placement. 
 Other emulators suffer from similar issues. 
+
 Read this [forum thread](http://board.byuu.org/viewtopic.php?f=3&t=517&start=0) for more info.
 
 ### Can you implement feature X?
