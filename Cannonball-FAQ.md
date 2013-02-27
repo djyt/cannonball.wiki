@@ -15,6 +15,8 @@ Read this [forum thread](http://board.byuu.org/viewtopic.php?f=3&t=517&start=0) 
 
 ### Can you implement feature X?
 
-Maybe. Some of the best ideas have come from the community so there's no harm in asking. As this is a hobby project, I tend to be somewhat selfish in how I spend my time on it. It's how I stay interested. However, the source code is available so there's nothing to stop anyone making basic changes. 
+Maybe. Some of the best ideas have come from the community. 
+
+However, as this is a hobby project, I tend to be somewhat selfish in how I spend my time on it. It's how I stay interested. However, the source code is available so there's nothing to stop anyone making basic changes. 
 
 
