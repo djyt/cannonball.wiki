@@ -1,3 +1,5 @@
+Firstly, read the [[Manual|Cannonball Manual]].
+
 ### I found a bug!
 
 Please report it [here](https://github.com/djyt/cannonball/issues). Please check that it isn't already reported, or covered in this FAQ first.
