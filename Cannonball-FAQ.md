@@ -6,7 +6,9 @@ Please report it [here](https://github.com/djyt/cannonball/issues). Please check
 
 Maybe. Some of the best ideas have come from the community. 
 
-However, as this is a hobby project, I tend to be somewhat selfish in how I spend my time on it. It's how I stay interested. However, the source code is available so there's nothing to stop anyone implementing features or making changes providing they abide by the license.
+However, as this is a hobby project, I tend to be somewhat selfish in how I spend my time on it. It's how I stay interested. 
+
+The source code is available so there's nothing to stop anyone implementing features or making changes providing they abide by the license.
 
 ### Cannonball is slow in full-screen mode!
 
