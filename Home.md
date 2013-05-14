@@ -8,6 +8,20 @@
 * New Game Modes
 * Many, many more enhancements
 
+#### Downloads
+
+* [Windows](http://www.massdestruction.co.uk/outrun/cannonball-v0181-w32.zip). You will also need to install [this](http://www.microsoft.com/download/en/details.aspx?id=5555).
+* [Mac OSX](http://www.spam-filter.de/osx/cannonball_-_the_enhanced_c_outrun_engine)
+* [Linux Ubuntu](http://www.mameau.com/cannonball-for-linux-x86_64i686-tars-compile-guide/)
+* [Linux openSUSE] (https://build.opensuse.org/package/show?package=cannonball&project=home%3Advlara)
+* [Open Pandora] (http://repo.openpandora.org/?page=detail&app=cannonball_ptitseb)
+
+#### Now What?
+
+* Read the [manual|Cannonball Manual] to get started.
+
+***
+
 | [Blog] (http://reassembler.blogspot.com) |
 [[Manual|Cannonball Manual]] | [[FAQ|Cannonball FAQ]] | 
 [Binaries] (http://reassembler.blogspot.co.uk/p/cannonball-open-source-outrun-engine.html) | 
