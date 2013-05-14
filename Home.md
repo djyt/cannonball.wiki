@@ -6,7 +6,7 @@
 * True Widescreen Play Mode
 * Force Feedback support
 * New Game Modes
-* Many, many more enhancements
+* [Many, many more enhancements](https://github.com/djyt/cannonball/wiki/Cannonball-Manual#enhancements)
 
 #### Downloads
 
