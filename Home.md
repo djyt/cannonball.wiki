@@ -26,3 +26,7 @@
 [[Manual|Cannonball Manual]] | [[FAQ|Cannonball FAQ]] | 
 [Binaries] (http://reassembler.blogspot.co.uk/p/cannonball-open-source-outrun-engine.html) | 
 [[TODO List|TODO]] | [[Helping Out|Helping Out]] |
+
+***
+Copyright (c) 2012-2013 Chris White.
+OutRun is a trademark of the SEGA Corporation. This project is not affiliated with SEGA in any way.
