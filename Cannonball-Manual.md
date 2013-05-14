@@ -1,3 +1,5 @@
+![CannonBall Logo](http://4.bp.blogspot.com/-Hn_TYq0Pyic/UZIDCTmGo9I/AAAAAAAAAqY/0k5j5UhFfPo/s320/logo_600px.png)
+
 ## What is Cannonball?
 
 Cannonball is a program which allows you to play an enhanced version of [Yu Suzuki](http://segaretro.org/Yu_Suzuki)'s seminal arcade racer, [OutRun](http://segaretro.org/Outrun), on a variety of systems. 
