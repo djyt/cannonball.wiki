@@ -24,7 +24,7 @@
 
 | [Blog] (http://reassembler.blogspot.com) |
 [[Manual|Cannonball Manual]] | [[FAQ|Cannonball FAQ]] | 
-[Binaries] (http://reassembler.blogspot.co.uk/p/cannonball-open-source-outrun-engine.html) | 
+[License] (https://github.com/djyt/cannonball/blob/master/docs/license.txt) | 
 [[TODO List|TODO]] | [[Helping Out|Helping Out]] |
 
 ***
