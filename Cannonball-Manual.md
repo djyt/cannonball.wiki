@@ -1,4 +1,4 @@
-![CannonBall Logo](http://4.bp.blogspot.com/-Hn_TYq0Pyic/UZIDCTmGo9I/AAAAAAAAAqY/0k5j5UhFfPo/s320/logo_600px.png)
+![CannonBall Logo](http://3.bp.blogspot.com/-wHz4hf8H0kQ/UZIDwolhHaI/AAAAAAAAAqg/wdf9M-v2isk/s1600/logo_600px.png)
 
 ## What is Cannonball?
 
