@@ -38,7 +38,7 @@ VIDEO
 - DONE: Stretch Mode
 
 REFACTORING/SOURCE CODE CLEANUP
-- Separate video.cpp further into SDL and emulation based class.
+- DONE: Separate video.cpp further into SDL and emulation based class.
 - Rename oinitengine class to something sensible
 - DONE: Clean up OSprites arrays
 - DONE: Combine cpp/hpp directories and update CMake files. 
