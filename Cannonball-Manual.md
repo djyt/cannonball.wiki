@@ -135,8 +135,6 @@ Simulate CRT scanlines. You can select the intensity of the scanlines.
 ![Screenshot](http://3.bp.blogspot.com/-mTEZd7VqUUw/UOhBUZPX0uI/AAAAAAAAAd8/qeO14VTkEts/s1600/scanlines.png)
 
 In windowed mode, scanlines require a scale factor of 2 or more.  
-Scanlines do not work in full-screen stretch mode.  
-Scanlines may result in some borders around the screen in full-screen mode.
 
 **Frames Per Second**
 
