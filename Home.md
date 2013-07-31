@@ -18,6 +18,8 @@ The latest version is 0.19 (July 2013)
 * [Linux openSUSE] (https://build.opensuse.org/package/show?package=cannonball&project=home%3Advlara)
 * [Open Pandora] (http://repo.openpandora.org/?page=detail&app=cannonball_ptitseb)
 
+...or try a cutdown [Javascript version](http://www.massdestruction.co.uk/cannonball) in your web browser. 
+
 #### Now What?
 
 * Read the [[manual|Cannonball Manual]] to get started.
