@@ -10,9 +10,9 @@
 
 #### Downloads
 
-The latest version is 0.19 (July 2013)
+The latest version is 0.191 (July 2013)
 
-* [Windows](http://www.massdestruction.co.uk/outrun/cannonball-v019-w32.zip) - You will also need to install [this](http://www.microsoft.com/download/en/details.aspx?id=5555).
+* [Windows](http://www.massdestruction.co.uk/outrun/cannonball-v0191-w32.zip) - You will also need to install [this](http://www.microsoft.com/download/en/details.aspx?id=5555).
 * [Mac OSX](http://www.spam-filter.de/osx/cannonball_-_the_enhanced_c_outrun_engine)
 * [Linux Ubuntu](http://www.mameau.com/cannonball-for-linux-x86_64i686-tars-compile-guide/)
 * [Linux openSUSE] (https://build.opensuse.org/package/show?package=cannonball&project=home%3Advlara)
