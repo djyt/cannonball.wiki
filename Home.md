@@ -5,6 +5,7 @@
 * Smoother 60fps gameplay
 * True Widescreen Play Mode
 * Force Feedback support
+* Custom Track support from [LayOut](https://github.com/djyt/layout/wiki)
 * [New Game Modes](http://reassembler.blogspot.co.uk/2013/01/cannonball-015-time-trial-mode.html)
 * [Many, many more enhancements](https://github.com/djyt/cannonball/wiki/Cannonball-Manual#enhancements)
 
