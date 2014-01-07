@@ -13,7 +13,8 @@
 
 The latest version is 0.21 (December 2013)
 
-* [Windows](http://www.massdestruction.co.uk/outrun/cannonball-v021-w32.zip) - You will also need to install [this](http://www.microsoft.com/download/en/details.aspx?id=5555).
+* [Windows](http://www.massdestruction.co.uk/outrun/cannonball-v021-w32.zip) - OpenGL Rendering: You will also need to install [this](http://www.microsoft.com/download/en/details.aspx?id=5555).
+* [Windows] (http://www.massdestruction.co.uk/outrun/cannonball-v021-w32-software_rendering.zip) - Software Rendering: Use if you have compatibility issues with the above build.
 * [Mac OSX](http://www.spam-filter.de/osx/cannonball_-_the_enhanced_c_outrun_engine)
 * [Linux Ubuntu](http://www.mameau.com/cannonball-for-linux-x86_64i686-tars-compile-guide/)
 * [Linux openSUSE] (https://build.opensuse.org/package/show?package=cannonball&project=home%3Advlara)
