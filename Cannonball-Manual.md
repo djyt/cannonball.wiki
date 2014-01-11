@@ -24,6 +24,7 @@ Some advanced options, like force feedback and music configuration, must be conf
 * 60 fps gameplay (smoother than the original game)
 * True widescreen mode (extend the play area by 25%)
 * High Resolution mode (improves sprite scaling)
+* [New Camera Views](http://reassembler.blogspot.co.uk/2013/12/cannonball-0121-new-views-attract-mode.html)
 * Time Trial Mode
 * Western, Japanese & [Prototype Track Support](http://reassembler.blogspot.co.uk/2013/01/unused-prototype-coconut-beach-track.html)
 * Support for Custom Tracks from [LayOut](https://github.com/djyt/layout/wiki)
@@ -33,6 +34,7 @@ Some advanced options, like force feedback and music configuration, must be conf
 * Force Feedback / Haptic Support (Windows Only)
 * Automatic gear change
 * Cheats (No Traffic, Infinite Time)
+* Optional Attract Mode AI Improvements
 * [More level objects](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
 
 ## Bug Fixes
