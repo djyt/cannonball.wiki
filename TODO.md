@@ -45,16 +45,16 @@ REFACTORING/SOURCE CODE CLEANUP
 
 GAME ENGINE
 - Add ghost racing.
-- Adjust camera y-position. 
 - Port service mode for completeness.
 - Play tracks in reverse? 
+- DONE: Adjust camera y-position. 
 - DONE: Load Japanese version track layouts.
 - DONE: Add time trial mode with individual level select.
 - DONE: Ability to play prototype Coconut Beach. 
 
 GAME EDITOR
-- Edit track layout in real-time.
-- Save and Load tracks to external files.
+- DONE: Edit track layout in real-time.
+- DONE: Save and Load tracks to external files.
 - Convert ROM based tracks to new format. 
 
 BUILD/PACKAGING
