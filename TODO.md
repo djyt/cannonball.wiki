@@ -1,7 +1,7 @@
 SOUND
 - Adjustments to sound/speed throttling
 - Ability to set volume of SFX vs. BGM
-- Toggle fixed audio ROM
+- DONE: Toggle fixed audio ROM
 - DONE: Ability to play WAVs in place of in-game music.
 - DONE: Integrate YM2151 chip emulation from MAME.
 - DONE: Finish porting Z80 program code.
