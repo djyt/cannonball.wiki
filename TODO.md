@@ -1,5 +1,7 @@
 SOUND
+- Adjustments to sound/speed throttling
 - Ability to set volume of SFX vs. BGM
+- Toggle fixed audio ROM
 - DONE: Ability to play WAVs in place of in-game music.
 - DONE: Integrate YM2151 chip emulation from MAME.
 - DONE: Finish porting Z80 program code.
@@ -11,6 +13,12 @@ ROM LOADING
 - DONE: Implement CRC32 checking on ROMs.
 
 CONTROLS
+- Microsoft XBox 360 Controller Support
+- Ability to abort controller reconfig
+- Support for controllers on different ports
+- Support for cabinets with a separate switch for high/low
+- Pedals min/max scaling values
+
 - DONE: Force Feedback [Ref1](http://askubuntu.com/questions/235297/when-will-the-sdl-1-3-libraries-be-available-implementing-force-feedback-or-h) [SDL 1.3 Docs](http://www.libsdl.org/tmp/SDL-1.3-docs/SDL__haptic_8h.html#_details) [DirectX API](http://msdn.microsoft.com/en-us/library/windows/desktop/ee417563%28v=vs.85%29.aspx)
 - DONE: Vibration
 - DONE: Analog input
@@ -19,6 +27,8 @@ CONTROLS
 - DONE: Non-toggling shifter (for driving cabs)
 
 UI
+- Multiple config support
+- Scrolling menus
 - DONE: Save/Load/Reset settings
 - DONE: Frame rate options
 - DONE: Ability to toggle dipswitches via inbuilt menu.
