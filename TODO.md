@@ -47,24 +47,24 @@ VIDEO
 - DONE: Stretch Mode
 
 REFACTORING/SOURCE CODE CLEANUP
-- DONE: Separate video.cpp further into SDL and emulation based class.
 - Rename oinitengine class to something sensible
 - DONE: Clean up OSprites arrays
 - DONE: Combine cpp/hpp directories and update CMake files. 
+- DONE: Separate video.cpp further into SDL and emulation based class.
 
 GAME ENGINE
 - Add ghost racing.
 - Port service mode for completeness.
-- Play tracks in reverse? 
 - DONE: Adjust camera y-position. 
 - DONE: Load Japanese version track layouts.
 - DONE: Add time trial mode with individual level select.
 - DONE: Ability to play prototype Coconut Beach. 
+- DROPPED: Play tracks in reverse? 
 
 GAME EDITOR
 - DONE: Edit track layout in real-time.
 - DONE: Save and Load tracks to external files.
-- Convert ROM based tracks to new format. 
+- DONE: Convert ROM based tracks to new format. 
 
 BUILD/PACKAGING
 - Integrate CPack to facilitate build distribution. Ref: http://isiswiki.georgetown.edu/zivy/software/CPackWindowsTutorial/CPackForWindows.html
