@@ -13,8 +13,9 @@ ROM LOADING
 - DONE: Implement CRC32 checking on ROMs.
 
 CONTROLS
-- Microsoft XBox 360 Controller Support
-- Ability to abort controller reconfig
+- XInput and Rumble
+- DONE: Microsoft XBox 360 Controller Support
+- DONE: Ability to abort controller reconfig
 - DONE: Support for controllers on different ports
 - Support for cabinets with a separate switch for high/low
 - Pedals min/max scaling values
