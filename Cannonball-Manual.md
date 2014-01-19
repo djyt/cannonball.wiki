@@ -231,6 +231,6 @@ Please note, I do not intend to support additional file formats like MP3. This i
 
 ***
  
-Copyright (c) 2012-2013 Chris White.
+Copyright (c) 2012-2014 Chris White.
 
 OutRun is a trademark of the SEGA Corporation. This project is not affiliated with SEGA in any way.
