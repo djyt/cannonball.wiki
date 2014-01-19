@@ -17,7 +17,7 @@ CONTROLS
 - DONE: Microsoft XBox 360 Controller Support
 - DONE: Ability to abort controller reconfig
 - DONE: Support for controllers on different ports
-- Support for cabinets with a separate switch for high/low
+- DONE: Support for cabinets with a separate switch for high/low
 - Pedals min/max scaling values
 - DONE: Force Feedback [Ref1](http://askubuntu.com/questions/235297/when-will-the-sdl-1-3-libraries-be-available-implementing-force-feedback-or-h) [SDL 1.3 Docs](http://www.libsdl.org/tmp/SDL-1.3-docs/SDL__haptic_8h.html#_details) [DirectX API](http://msdn.microsoft.com/en-us/library/windows/desktop/ee417563%28v=vs.85%29.aspx)
 - DONE: Vibration
