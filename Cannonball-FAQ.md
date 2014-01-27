@@ -6,12 +6,12 @@ Please report it [here](https://github.com/djyt/cannonball/issues). Please check
 
 ### How do I use my XBox 360 Controller?
 
-* Edit the config.xml file so that the accelerator and brake are set to the same axis:
-`<axis>`
-`  <wheel>0</wheel>`
-`  <accel>2</accel>`
-`  <brake>3</brake>`
-`</axis>`
+* Edit the config.xml file so that the accelerator and brake are set to the same axis:  
+`<axis>`  
+`  <wheel>0</wheel>`  
+`  <accel>2</accel>`  
+`  <brake>3</brake>`  
+`</axis>`  
 
 * Plug in the controller and start CannonBall.
 * Enable Analog controls in the Settings Controls menu.
