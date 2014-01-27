@@ -11,10 +11,9 @@ Please report it [here](https://github.com/djyt/cannonball/issues). Please check
 `  <wheel>0</wheel>`  
 `  <accel>2</accel>`  
 `  <brake>3</brake>`  
-`</axis>`  
-
+`</axis>`
 * Plug in the controller and start CannonBall.
-* Enable Analog controls in the Settings Controls menu.
+* Enable analog controls in the Settings Controls menu.
 * Configure the buttons using the menu.    
 
 ### Can you implement feature X?
