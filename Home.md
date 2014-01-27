@@ -34,5 +34,5 @@ The latest version is 0.22 (January 2014)
 [[TODO List|TODO]] | [[Helping Out|Helping Out]] |
 
 ***
-Copyright (c) 2012-2014 Chris White.
+Copyright (c) 2012-2014 Chris White.  
 OutRun is a trademark of the SEGA Corporation. This project is not affiliated with SEGA in any way.
