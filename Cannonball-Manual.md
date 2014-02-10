@@ -6,7 +6,7 @@ Cannonball is a program which allows you to play an enhanced version of [Yu Suzu
 
 Cannonball is not an emulator; it is a complete rewrite of the original game into portable C++.
 
-![Screenshot](https://a248.e.akamai.net/camo.github.com/1e2ec292ebbd7616fdbe4948b3ae95d1d1532156/687474703a2f2f332e62702e626c6f6773706f742e636f6d2f2d3450514e6a517a2d74586f2f55503348644636573553492f4141414141414141416a412f5338554e6b422d7a4853382f73313630302f496d616765312e706e67)
+![Screenshot](http://4.bp.blogspot.com/-HAZstwy1nS0/UrmyYzHn87I/AAAAAAAAA0U/A14aQz5xBxM/s1600/view1.png)
 
 ## Getting Started
 
