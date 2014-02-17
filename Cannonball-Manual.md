@@ -25,7 +25,8 @@ Some advanced options, like force feedback and music configuration, must be conf
 * True widescreen mode (extend the play area by 25%)
 * High Resolution mode (improves sprite scaling)
 * [New Camera Views](http://reassembler.blogspot.co.uk/2013/12/cannonball-0121-new-views-attract-mode.html)
-* Time Trial Mode
+* Time Trial Mode (Beat your time on a chosen level)
+* Continuous Mode (Play all 15 stages sequentially)
 * Western, Japanese & [Prototype Track Support](http://reassembler.blogspot.co.uk/2013/01/unused-prototype-coconut-beach-track.html)
 * Support for Custom Tracks from [LayOut](https://github.com/djyt/layout/wiki)
 * Customisable Music
