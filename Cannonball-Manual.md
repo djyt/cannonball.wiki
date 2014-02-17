@@ -30,6 +30,7 @@ Some advanced options, like force feedback and music configuration, must be conf
 * Western, Japanese & [Prototype Track Support](http://reassembler.blogspot.co.uk/2013/01/unused-prototype-coconut-beach-track.html)
 * Support for Custom Tracks from [LayOut](https://github.com/djyt/layout/wiki)
 * Customisable Music
+* Toggle [Fixed Audio ROM](http://reassembler.blogspot.co.uk/2013/01/outrun-original-game-shipped-with.html)
 * High Score Saving
 * Analog and Digital Controllers Supported
 * Force Feedback / Haptic Support (Windows Only)
