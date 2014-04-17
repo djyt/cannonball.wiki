@@ -128,7 +128,9 @@ More details can be found [here.](http://reassembler.blogspot.co.uk/2013/01/cann
 
 This is a new game mode. Play all 15 stages sequentially with no road split. This mode features its own high-score table.
 
-## Japanese Courses
+## Additional Course Options
+
+### Japanese Courses
 
 The original Japanese release of OutRun had different track layouts to the final Western release. Overall, the game is tougher with sharper unforgiving hills, and more aggressive turns. 
 
@@ -139,6 +141,12 @@ However, it's great to see the evolution of the track design between versions. A
 ![World Map](http://3.bp.blogspot.com/_G8-NchROEFI/S8N-R2-y9UI/AAAAAAAAABU/D0tkCXwcMas/s1600/0005.png)![Jap Map](http://1.bp.blogspot.com/_G8-NchROEFI/S8N-OHV7l4I/AAAAAAAAABM/hpdaRoK1JKc/s1600/0014.png)
 
 Japanese tracks can be selected using the internal menu. Note that each set of tracks has its own high score table.
+
+### Prototype Coconut Beach 
+
+OutRun contains an early, unused version of Coconut Beach (aka Stage 1). It is significantly different from both the Japanese and World versions of this level. It's tougher, with sharper bends although the final chicane is missing.  You'll notice there are a few scenery changes, as well as small amounts of ground debris. There are also scenery errors with directional signs pointing the wrong way.
+
+This track can be enabled in the game engine settings using the menu system.
 
 ## Camera Views
 
