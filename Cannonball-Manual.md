@@ -51,7 +51,7 @@ Fixes for bugs present in the original game:
 
 ## Controls
 
-# Digital Controls
+### Digital Controls
 
 Connect joypads, steering wheels and pedals before starting Cannonball. 
 
@@ -71,7 +71,7 @@ The default keys are as follows. You can redefine the keys in the menu.
 
 Analog controls are simulated with digital controls. For example, when you press the left key it takes a second or so until the steering wheel is actually at the hard-left position. You can adjust this speed in the settings to make the controls more responsive (or twitchy if you like!) 
 
-# Analog Controls
+### Analog Controls
 
 Cannonball can also work with analog controllers including racing wheels and pedals.
 
@@ -81,7 +81,7 @@ There are a few advanced options you might need to edit in the config.xml file. 
 
 There is a further **zone** setting to denote how much of the turning circle of your wheel should be used. Increasing this value from 0 means less of the turning circle of your wheel will be used. This results in tighter steering.
 
-# Force Feedback
+### Force Feedback
 
 Cannonball provides support for force feedback devices on Windows only. 
 
@@ -113,7 +113,7 @@ If the wheel rocks left and right whilst driving normally, lower the zone and/or
 
 ## New Game Modes
 
-# Time Trial Mode
+### Time Trial Mode
 
 This is a new game mode that allows you to compete for a best time on any of the 15 tracks. You select a particular track and choose the number of laps you would like to attempt. 
 
@@ -124,7 +124,7 @@ This is a new game mode that allows you to compete for a best time on any of the
 
 More details can be found [here.](http://reassembler.blogspot.co.uk/2013/01/cannonball-015-time-trial-mode.html)
 
-# Continuous Mode
+### Continuous Mode
 
 This is a new game mode. Play all 15 stages sequentially with no road split. This mode features its own high-score table.
 
