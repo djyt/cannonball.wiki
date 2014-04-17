@@ -238,7 +238,8 @@ Please note, I do not intend to support additional file formats like MP3. This i
 
 There are a choice of three views: original, in-car and overhead. You can use the shift key to toggle between them, although this can be redefined. You can toggle the view at any point during gameplay. 
 
-<img src="http://1.bp.blogspot.com/-y7mlmhiYwRI/Urmyd1YpyJI/AAAAAAAAA0c/ly2iuSb7JEk/s1600/view2.png" width="400px"><img src="http://2.bp.blogspot.com/-lIZ3MpoEdmU/UrmymykuE_I/AAAAAAAAA0k/RK-VEvxffBk/s1600/view3.png" width="400px">
+<img src="http://4.bp.blogspot.com/-HAZstwy1nS0/UrmyYzHn87I/AAAAAAAAA0U/A14aQz5xBxM/s1600/view1.png" width="300px">
+<img src="http://1.bp.blogspot.com/-y7mlmhiYwRI/Urmyd1YpyJI/AAAAAAAAA0c/ly2iuSb7JEk/s1600/view2.png" width="300px"><img src="http://2.bp.blogspot.com/-lIZ3MpoEdmU/UrmymykuE_I/AAAAAAAAA0k/RK-VEvxffBk/s1600/view3.png" width="300px">
 
 ***
  
