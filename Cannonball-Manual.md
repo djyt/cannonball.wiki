@@ -214,6 +214,10 @@ This is a new game mode that allows you to compete for a best time on any of the
 
 More details can be found [here.](http://reassembler.blogspot.co.uk/2013/01/cannonball-015-time-trial-mode.html)
 
+## Continuous Mode
+
+This is a new game mode. Play all 15 stages sequentially with no road split. This mode features its own high-score table.
+
 ## Japanese Courses
 
 The original Japanese release of OutRun had different track layouts to the final Western release. Overall, the game is tougher with sharper unforgiving hills, and more aggressive turns. 
