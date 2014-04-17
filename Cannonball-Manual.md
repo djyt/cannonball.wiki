@@ -233,6 +233,13 @@ You must edit the config.xml file to configure the music.
 
 Please note, I do not intend to support additional file formats like MP3. This is a decision to avoid bloating the codebase with third party libraries. Convert your files with a free audio editor like [Audacity](http://audacity.sourceforge.net/).
 
+
+## Camera Views
+
+Press the shift key during gameplay to toggle the camera viewpoints. There are two additional camera viewpoints in CannonBall (overhead view and in-car view).
+
+<img src="http://1.bp.blogspot.com/-y7mlmhiYwRI/Urmyd1YpyJI/AAAAAAAAA0c/ly2iuSb7JEk/s1600/view2.png" width="400px"><img src="http://2.bp.blogspot.com/-lIZ3MpoEdmU/UrmymykuE_I/AAAAAAAAA0k/RK-VEvxffBk/s1600/view3.png" width="400px">
+
 ***
  
 Copyright (c) 2012-2014 Chris White.
