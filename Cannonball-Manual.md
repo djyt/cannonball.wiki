@@ -109,6 +109,52 @@ Unfortunately, due to the range of hardware on the market it's impossible to say
 
 If the wheel rocks left and right whilst driving normally, lower the zone and/or lower the min_force setting. 
 
+
+
+## Time Trial Mode
+
+This is a new game mode that allows you to compete for a best time on any of the 15 tracks. You select a particular track and choose the number of laps you would like to attempt. 
+
+![screenshot](http://1.bp.blogspot.com/-3zkhUGa2kpM/UPLzRCIkocI/AAAAAAAAAfo/bp7OLZiZQBc/s1600/Image2.png)
+![screenshot](http://3.bp.blogspot.com/-8UsZXRjyUBU/UPLzfpphGsI/AAAAAAAAAfw/07Oantetpg0/s1600/Image6.png)
+![screenshot](http://2.bp.blogspot.com/-njr7DW7PHXE/UPLz0N8QVdI/AAAAAAAAAf4/JMb8sbTUNig/s1600/Image7.png)
+![screenshot](http://3.bp.blogspot.com/-ELD1YYPTb1w/UPL0S9pnV6I/AAAAAAAAAgA/1YLygdUemh0/s1600/Image9.png)
+
+More details can be found [here.](http://reassembler.blogspot.co.uk/2013/01/cannonball-015-time-trial-mode.html)
+
+## Continuous Mode
+
+This is a new game mode. Play all 15 stages sequentially with no road split. This mode features its own high-score table.
+
+## Japanese Courses
+
+The original Japanese release of OutRun had different track layouts to the final Western release. Overall, the game is tougher with sharper unforgiving hills, and more aggressive turns. 
+
+This selection of tracks is less polished; Coconut Beach is nowhere near as rich in terms of design and the overall difficulty curve doesn't feel as good. 
+
+However, it's great to see the evolution of the track design between versions. And Gateway has some cool twists and turns that were removed due to it becoming an easier stage in the Western version. 
+
+![World Map](http://3.bp.blogspot.com/_G8-NchROEFI/S8N-R2-y9UI/AAAAAAAAABU/D0tkCXwcMas/s1600/0005.png)![Jap Map](http://1.bp.blogspot.com/_G8-NchROEFI/S8N-OHV7l4I/AAAAAAAAABM/hpdaRoK1JKc/s1600/0014.png)
+
+Japanese tracks can be selected using the internal menu. Note that each set of tracks has its own high score table.
+
+## Music Customization
+
+Cannonball can play WAVs instead of using the inbuilt game music. Configure the name of the replacement tracks for full ingame integration! 
+
+![Screenshot](http://3.bp.blogspot.com/-zl1uefT_KFk/UN-NkDghETI/AAAAAAAAAc0/ZRgJnLtf1fY/s1600/music_customize.png)
+
+You must edit the config.xml file to configure the music. 
+
+Please note, I do not intend to support additional file formats like MP3. This is a decision to avoid bloating the codebase with third party libraries. Convert your files with a free audio editor like [Audacity](http://audacity.sourceforge.net/).
+
+## Camera Views
+
+There are a choice of three views: original, in-car and overhead. You can use the shift key to toggle between them, although this can be redefined. You can toggle the view at any point during gameplay. 
+
+<img src="http://4.bp.blogspot.com/-HAZstwy1nS0/UrmyYzHn87I/AAAAAAAAA0U/A14aQz5xBxM/s1600/view1.png" width="300px">
+<img src="http://1.bp.blogspot.com/-y7mlmhiYwRI/Urmyd1YpyJI/AAAAAAAAA0c/ly2iuSb7JEk/s1600/view2.png" width="300px"><img src="http://2.bp.blogspot.com/-lIZ3MpoEdmU/UrmymykuE_I/AAAAAAAAA0k/RK-VEvxffBk/s1600/view3.png" width="300px">
+
 ## Configuration Options
 
 Basic configuration is available through the built in interface.
@@ -202,51 +248,6 @@ This screenshot illustrates the problem on MAME:
 ![Screenshot](http://2.bp.blogspot.com/-Lpi7_WvSIVU/TyhetoRL5wI/AAAAAAAAAKo/NoloCOJ3SUw/s1600/0002.png)
 
 More information can be found [here.](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
-
-## Time Trial Mode
-
-This is a new game mode that allows you to compete for a best time on any of the 15 tracks. You select a particular track and choose the number of laps you would like to attempt. 
-
-![screenshot](http://1.bp.blogspot.com/-3zkhUGa2kpM/UPLzRCIkocI/AAAAAAAAAfo/bp7OLZiZQBc/s1600/Image2.png)
-![screenshot](http://3.bp.blogspot.com/-8UsZXRjyUBU/UPLzfpphGsI/AAAAAAAAAfw/07Oantetpg0/s1600/Image6.png)
-![screenshot](http://2.bp.blogspot.com/-njr7DW7PHXE/UPLz0N8QVdI/AAAAAAAAAf4/JMb8sbTUNig/s1600/Image7.png)
-![screenshot](http://3.bp.blogspot.com/-ELD1YYPTb1w/UPL0S9pnV6I/AAAAAAAAAgA/1YLygdUemh0/s1600/Image9.png)
-
-More details can be found [here.](http://reassembler.blogspot.co.uk/2013/01/cannonball-015-time-trial-mode.html)
-
-## Continuous Mode
-
-This is a new game mode. Play all 15 stages sequentially with no road split. This mode features its own high-score table.
-
-## Japanese Courses
-
-The original Japanese release of OutRun had different track layouts to the final Western release. Overall, the game is tougher with sharper unforgiving hills, and more aggressive turns. 
-
-This selection of tracks is less polished; Coconut Beach is nowhere near as rich in terms of design and the overall difficulty curve doesn't feel as good. 
-
-However, it's great to see the evolution of the track design between versions. And Gateway has some cool twists and turns that were removed due to it becoming an easier stage in the Western version. 
-
-![World Map](http://3.bp.blogspot.com/_G8-NchROEFI/S8N-R2-y9UI/AAAAAAAAABU/D0tkCXwcMas/s1600/0005.png)![Jap Map](http://1.bp.blogspot.com/_G8-NchROEFI/S8N-OHV7l4I/AAAAAAAAABM/hpdaRoK1JKc/s1600/0014.png)
-
-Japanese tracks can be selected using the internal menu. Note that each set of tracks has its own high score table.
-
-## Music Customization
-
-Cannonball can play WAVs instead of using the inbuilt game music. Configure the name of the replacement tracks for full ingame integration! 
-
-![Screenshot](http://3.bp.blogspot.com/-zl1uefT_KFk/UN-NkDghETI/AAAAAAAAAc0/ZRgJnLtf1fY/s1600/music_customize.png)
-
-You must edit the config.xml file to configure the music. 
-
-Please note, I do not intend to support additional file formats like MP3. This is a decision to avoid bloating the codebase with third party libraries. Convert your files with a free audio editor like [Audacity](http://audacity.sourceforge.net/).
-
-
-## Camera Views
-
-There are a choice of three views: original, in-car and overhead. You can use the shift key to toggle between them, although this can be redefined. You can toggle the view at any point during gameplay. 
-
-<img src="http://4.bp.blogspot.com/-HAZstwy1nS0/UrmyYzHn87I/AAAAAAAAA0U/A14aQz5xBxM/s1600/view1.png" width="300px">
-<img src="http://1.bp.blogspot.com/-y7mlmhiYwRI/Urmyd1YpyJI/AAAAAAAAA0c/ly2iuSb7JEk/s1600/view2.png" width="300px"><img src="http://2.bp.blogspot.com/-lIZ3MpoEdmU/UrmymykuE_I/AAAAAAAAA0k/RK-VEvxffBk/s1600/view3.png" width="300px">
 
 ***
  
