@@ -160,7 +160,7 @@ There are a choice of three views: original, in-car and overhead. You can use th
 Basic configuration is available through the built in interface.
 Advanced configuration is done by editing [config.xml](https://github.com/djyt/cannonball/blob/master/res/config.xml) manually. 
 
-**Video Modes**
+### Video Modes
 
 You can select between a window and full-screen. The original game runs at 320x224. Scaling beyond this could incur a performance hit on underpowered platforms. 
 
@@ -206,6 +206,8 @@ Cannonball provides three options:
 Extends the play area to widescreen. The internal resolution is set to 398x224, which is approximately a 16:9 aspect ratio. This means the screen is 25% wider and you get to see more of the game world. There are some things to note about this mode:
 * The music selection screen and course map screen still display in 4:3, due to art limitations.
 * The tilemap x-scroll position is different, to compensate for tilemap wrapping. So the backdrop position will be slightly different to the normal mode.
+
+### OutRun Engine Settings
 
 **Game Time**
 
