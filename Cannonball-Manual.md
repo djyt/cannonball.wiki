@@ -12,7 +12,8 @@ Cannonball is not an emulator; it is a complete rewrite of the original game int
 
 1. Binaries can be downloaded from [here](https://github.com/djyt/cannonball/wiki).  
 
-2. You will need the OutRun Revision B ROMs. They must be named correctly and uncompressed to the roms subdirectory. Most problems arise from incorrect ROM naming. [roms.txt](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) specifies exactly what you need.     
+2. You will need the OutRun Revision B ROMs. They must be named correctly and uncompressed to the roms subdirectory. 
+  Most problems arise from incorrect ROM naming. [roms.txt](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) specifies exactly what you need.     
 You can optionally add the Japanese ROMS for additional courses (found in the outruno set).  
 Run Cannonball from the command line to check there are no errors.  
 
