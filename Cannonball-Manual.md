@@ -205,9 +205,12 @@ More information can be found [here.](http://reassembler.blogspot.co.uk/2012/01/
 
 ## Time Trial Mode
 
-![screenshot](http://3.bp.blogspot.com/-ELD1YYPTb1w/UPL0S9pnV6I/AAAAAAAAAgA/1YLygdUemh0/s1600/Image9.png)
+This is a new game mode that allows you to compete for a best time on any of the 15 tracks. You select a particular track and choose the number of laps you would like to attempt. 
 
-This is a new game mode that allows you to compete for a best time on any of the 15 tracks.
+![screenshot](http://1.bp.blogspot.com/-3zkhUGa2kpM/UPLzRCIkocI/AAAAAAAAAfo/bp7OLZiZQBc/s1600/Image2.png)
+![screenshot](http://3.bp.blogspot.com/-8UsZXRjyUBU/UPLzfpphGsI/AAAAAAAAAfw/07Oantetpg0/s1600/Image6.png)
+![screenshot](http://2.bp.blogspot.com/-njr7DW7PHXE/UPLz0N8QVdI/AAAAAAAAAf4/JMb8sbTUNig/s1600/Image7.png)
+![screenshot](http://3.bp.blogspot.com/-ELD1YYPTb1w/UPL0S9pnV6I/AAAAAAAAAgA/1YLygdUemh0/s1600/Image9.png)
 
 More details can be found [here.](http://reassembler.blogspot.co.uk/2013/01/cannonball-015-time-trial-mode.html)
 
