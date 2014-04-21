@@ -111,7 +111,15 @@ Unfortunately, due to the range of hardware on the market it's impossible to say
 
 If the wheel rocks left and right whilst driving normally, lower the zone and/or lower the min_force setting. 
 
-## New Game Modes
+## Game Modes
+
+### Original Mode
+
+Replicate the original 4:3 arcade experience as closely as possible.
+
+### Enhanced Mode
+
+Enable enhanced features including widescreen, 60 fps gameplay and high resolution sprite scaling.
 
 ### Time Trial Mode
 
