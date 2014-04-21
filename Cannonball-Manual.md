@@ -258,7 +258,7 @@ Play sounds in attract mode.
 
 Preview the music tracks at the point of selection in-game. The original game did not have this option and you would not hear the audio track until the game started. 
 
-### Fix Samples
+### Fix Corrupted Audio
 
 OutRun shipped with a corrupted ROM which contained some of the percussion samples used by the music tracks. Every music track bar Last Wave, is affected by this. Even the original sound track CDs, recorded from the production boards, contain the glitch!
 
