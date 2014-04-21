@@ -156,6 +156,12 @@ OutRun contains an early, unused version of Coconut Beach (aka Stage 1). It is s
 
 This track can be enabled in the game engine settings using the menu system.
 
+### Customized Tracks
+
+![LayOut Screenshot](https://camo.githubusercontent.com/3d38b618f848005f3b6e95c72173229cb5b24c67/687474703a2f2f6d6173736465737472756374696f6e2e636f2e756b2f6c61796f75742f73637265656e732f73637265656e73686f74312e706e67)
+
+Bored of the existing OutRun tracks? You can make your own using [LayOut](https://github.com/djyt/layout/wiki) and play them in CannonBall. 
+
 ## Camera Views
 
 There are a choice of three views: original, in-car and overhead. You can use the shift key to toggle between them, although this can be redefined. You can toggle the view at any point during gameplay. 
