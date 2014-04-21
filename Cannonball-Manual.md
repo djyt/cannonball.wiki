@@ -237,10 +237,6 @@ Change the gear shift behaviour. Useful to configure based on your target hardwa
 * 1 = Manual    (Hold to shift, for cabinet play)
 * 2 = Automatic (No need to change gear)
 
-**Advertise Sound**
-
-Play sounds in attract mode. 
-
 **Extra Level Objects**
 
 For performance reasons, the original game has a limited number of object slots. On particularly busy levels, like Gateway, all the slots are used. This randomly causes elements from the level to be missing. The broken arches are an example of this. Setting this option fixes this issue. Disable it for the original experience.
@@ -252,7 +248,33 @@ This screenshot illustrates the problem on MAME:
 More information can be found [here.](http://reassembler.blogspot.co.uk/2012/01/gateways-broken-arches.html)
 
 
-### Music Customization
+## Audio Settings
+
+### Advertise Sound
+
+Play sounds in attract mode. 
+
+### Preview Music
+
+Preview the music tracks at the point of selection in-game. The original game did not have this option and you would not hear the audio track until the game started. 
+
+### Fix Samples
+
+OutRun shipped with a corrupted ROM which contained some of the percussion samples used by the music tracks. Every music track bar Last Wave, is affected by this. Even the original sound track CDs, recorded from the production boards, contain the glitch!
+
+The offending rom, **opr-10188.71**, appears to have a single bit stuck high (xx1xxxxx). The sample data is distorted as a result.
+
+The samples in this file include the wood blocks and big cymbal crashes. The most noticeable difference is for Splash Wave, which uses many of these samples in it's introduction.
+
+You can visually see the problem in the screenshot below. The bottom waveform is the glitched version. The top waveform is a corrected version. 
+
+![Screenshot](http://2.bp.blogspot.com/-zn6in6BlhNk/UOhwnALSEeI/AAAAAAAAAeg/nJXtTPlB0t8/s400/waveforms.png)
+
+The audio ROM can be patched using the [bspatch](http://www.daemonology.net/bsdiff/) tool and placed in the roms subdirectory. It should be named **opr-10188.71f**. It can be toggled using the in-built configuration menu. 
+
+The file to patch against the audio rom can be found in the [following file](http://www.massdestruction.co.uk/outrun_enhanced_v103.zip). You will need the file entitled **patch-opr-10188.71**. Patch this against the original audio rom to produce the fixed file. 
+
+### Custom Audio Tracks
 
 Cannonball can play WAVs instead of using the inbuilt game music. Configure the name of the replacement tracks for full ingame integration! 
 
