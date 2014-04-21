@@ -176,17 +176,19 @@ Advanced configuration is done by editing [config.xml](https://github.com/djyt/c
 
 ### Video Modes
 
-You can select between a window and full-screen. The original game runs at 320x224. Scaling beyond this could incur a performance hit on underpowered platforms. 
+There are two versions of CannonBall. One supports OpenGL Hardware acceleration; the other uses pure software rendering. The software version is compatible with a wider range of graphics cards but is slower as a result.
 
-**Full-Screen Mode**
+**Window Modes**
 
-For full-screen mode, Cannonball retains the existing resolution your monitor is set to and scales the screen appropriately. This is to avoid problems with widescreen LCD monitors stretching lower resolution images. If you run into performance problems in full-screen mode, lower your desktop resolution before starting Cannonball.
+CannonBall can be run in the following modes:
 
-The image can be stretched to fit the entire screen at the expense of maintaining the true aspect ratio.
+* Windowed (Can be scaled appropriately)
+* Full-Screen Mode (Aspect ratio maintained. Borders may be present.)
+* Full-Screen Stretch (Aspect ratio may be lost. No borders.)
 
-**Windowed Mode**
+**Vertical Sync**
 
-There is an option to toggle the scale factor.
+CannonBall should v-sync in full-screen mode. For the OpenGL version, you may need to force a vertical sync at 60Hz in your driver settings. 
 
 **Hi Res Mode**
 
