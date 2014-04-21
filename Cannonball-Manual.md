@@ -252,7 +252,7 @@ More information can be found [here.](http://reassembler.blogspot.co.uk/2012/01/
 
 ### Advertise Sound
 
-Play sounds in attract mode. 
+Play sounds in attract mode.
 
 ### Preview Music
 
@@ -270,9 +270,11 @@ You can visually see the problem in the screenshot below. The bottom waveform is
 
 ![Screenshot](http://2.bp.blogspot.com/-zn6in6BlhNk/UOhwnALSEeI/AAAAAAAAAeg/nJXtTPlB0t8/s400/waveforms.png)
 
-The audio ROM can be patched using the [bspatch](http://www.daemonology.net/bsdiff/) tool and placed in the roms subdirectory. It should be named **opr-10188.71f**. It can be toggled using the in-built configuration menu. 
+The corrupt audio ROM can be patched using the [bspatch](http://www.daemonology.net/bsdiff/) tool. 
 
 The file to patch against the audio rom can be found in the [following file](http://www.massdestruction.co.uk/outrun_enhanced_v103.zip). You will need the file entitled **patch-opr-10188.71**. Patch this against the original audio rom to produce the fixed file. 
+
+The fixed file should be placed in the roms subdirectory. It should be named **opr-10188.71f**. It can be toggled using the in-built configuration menu. 
 
 ### Custom Audio Tracks
 
