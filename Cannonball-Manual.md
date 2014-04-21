@@ -251,7 +251,8 @@ Change the gear shift behaviour. Useful to configure based on your target hardwa
 
 * 0 = Manual    (Click to shift, for normal play)
 * 1 = Manual    (Hold to shift, for cabinet play)
-* 2 = Automatic (No need to change gear)
+* 2 = Manual    (Separate Buttons for High/Low)
+* 3 = Automatic (No need to change gear)
 
 **Extra Level Objects**
 
