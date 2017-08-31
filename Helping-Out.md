@@ -1,7 +1,6 @@
 ## Contacting Me
 
 I would be delighted to help and support you with attempts to port Cannonball to another platform.  
-[The forums](http://reassembler.game-host.org/) are the best place to talk, so the info is preserved for others.  
 I can be e-mailed here: ![E-Mail](http://www.massdestruction.co.uk/images/email.png)
 
 
