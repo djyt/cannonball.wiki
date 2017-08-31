@@ -17,7 +17,6 @@ The latest version is 0.3 (November 2014)
 * [Windows](http://www.massdestruction.co.uk/outrun/cannonball-v03-w32-software_rendering.zip) - Software Rendering: Use if you have compatibility issues with the above build.
 
 Ports by other people: 
-* [Linux openSUSE](https://build.opensuse.org/package/show?package=cannonball&project=home%3Advlara)
 * [Open Pandora](http://repo.openpandora.org/?page=detail&app=cannonball_ptitseb)
 * [Android](http://octo-dev.co.uk/projects/octo/outrun/)
 
