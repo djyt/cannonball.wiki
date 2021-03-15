@@ -7,9 +7,13 @@ Please report it [here](https://github.com/djyt/cannonball/issues). Please do no
 ### How do I use my Controller?
 
 * Plug in the controller and start CannonBall.
-* Enable analog controls in the Settings Controls menu.
-* Configure the buttons using the menu.
-* You can edit config.xml to configure dead-zones and more advanced options.
+* Use the cursor keys to navigate the menu and 'Z' to select.
+* Choose **Settings**
+* Choose **Controls**
+* **Gamepad Found** should be displayed in the top left of the screen
+* Toggle **Analog On** if you have an analog thumb-stick, and/or analog controls for accelerate and brake
+* Choose **Redefine Gamepad** and configure the buttons
+* You can also edit config.xml to configure dead-zones and more advanced options.
 
 ### Can you implement feature X?
 
