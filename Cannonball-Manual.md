@@ -12,8 +12,7 @@ Cannonball is not an emulator; it is a complete rewrite of the original game int
 
 1. Compiled versions of CannonBall can be downloaded from [here](https://github.com/djyt/cannonball/wiki).  
 
-2. You will need the OutRun Revision B ROMs. They must be named correctly and uncompressed to the roms subdirectory.  
-Most problems arise from incorrect ROM naming. [roms.txt](https://github.com/djyt/cannonball/blob/master/roms/roms.txt) specifies exactly what you need.     
+2. You will need the OutRun Revision B ROMs. They must be uncompressed to the roms subdirectory.    
 You can optionally add the Japanese ROMS for additional courses (found in the outruno set).  
 
 3. Run Cannonball by clicking the relevant icon.
@@ -77,7 +76,7 @@ Cannonball can also work with analog controllers including racing wheels and ped
 
 You can enable analog controls in the Settings -> Controls menu. You should also redefine the gamepad buttons accordingly for start/coin in etc.
 
-There are a few advanced options you might need to edit in the config.xml file. These include which axis the steering and pedals are mapped to. You should be able to check this using the driver software provided with your wheel. It is recommended that each control is mapped to a **separate axis** in your driver software. However, there is limited **split axis** support. To enable this, simply configure both the brake and accelerator to be on the same axis. 
+There are a few advanced options you might need to edit in the config.xml file. These include which axis the steering and pedals are mapped to. You should be able to check this using the driver software provided with your wheel. It is recommended that each control is mapped to a **separate axis** in your driver software. 
 
 There is a further **zone** setting to denote how much of the turning circle of your wheel should be used. Increasing this value from 0 means less of the turning circle of your wheel will be used. This results in tighter steering.
 
@@ -294,7 +293,7 @@ The corrupt audio ROM can be patched using the [bspatch](http://www.daemonology.
 
 The file to patch against the audio rom can be found in the [following file](http://www.massdestruction.co.uk/outrun_enhanced_v103.zip). You will need the file entitled **patch-opr-10188.71**. Patch this against the original audio rom to produce the fixed file. 
 
-The fixed file should be placed in the roms subdirectory. It should be named **opr-10188.71f**. It can be toggled using the in-built configuration menu. 
+The fixed file should be placed in the roms subdirectory. It can be toggled using the in-built configuration menu. 
 
 ### Custom Audio Tracks
 
@@ -308,6 +307,6 @@ Please note, I do not intend to support additional file formats like MP3. This i
 
 ***
  
-Copyright (c) 2012-2014 Chris White.
+Copyright (c) 2012-2021 Chris White.
 
 OutRun is a trademark of the SEGA Corporation. This project is not affiliated with SEGA in any way.
