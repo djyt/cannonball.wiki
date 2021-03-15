@@ -4,17 +4,12 @@ Firstly, read the [[Manual|Cannonball Manual]].
 
 Please report it [here](https://github.com/djyt/cannonball/issues). Please do not report bugs related to the non-Windows ports, as I don't maintain these. Please speak with the appropriate port owners. 
 
-### How do I use my XBox 360 Controller?
+### How do I use my Controller?
 
-* Edit the config.xml file so that the accelerator and brake are set to the same axis:  
-`<axis>`  
-`  <wheel>0</wheel>`  
-`  <accel>2</accel>`  
-`  <brake>2</brake>`  
-`</axis>`
 * Plug in the controller and start CannonBall.
 * Enable analog controls in the Settings Controls menu.
-* Configure the buttons using the menu.    
+* Configure the buttons using the menu.
+* You can edit config.xml to configure dead-zones and more advanced options.
 
 ### Can you implement feature X?
 
