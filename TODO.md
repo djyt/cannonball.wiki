@@ -1,5 +1,5 @@
 SOUND
-- Adjustments to sound/speed throttling
+- DONE: Adjustments to sound/speed throttling
 - Ability to set volume of SFX vs. BGM
 - DONE: Toggle fixed audio ROM
 - DONE: Ability to play WAVs in place of in-game music.
@@ -9,7 +9,7 @@ SOUND
 
 ROM LOADING
 - Integrate failure messages with inbuilt display. 
-- Load ROMs based on CRC32 as opposed to filename to avoid naming problems.
+- DONE: Load ROMs based on CRC32 as opposed to filename to avoid naming problems.
 - DONE: Implement CRC32 checking on ROMs.
 
 CONTROLS
@@ -26,7 +26,7 @@ CONTROLS
 - DONE: Non-toggling shifter (for driving cabs)
 
 UI
-- Multiple config support
+- DONE: Multiple config support
 - Scrolling menus
 - DONE: Save/Load/Reset settings
 - DONE: Frame rate options
