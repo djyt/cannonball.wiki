@@ -11,10 +11,9 @@
 
 #### Downloads
 
-The latest version is 0.3 (November 2014)
+The latest version is 0.31 (March 2021)
 
-* [Windows](http://www.massdestruction.co.uk/outrun/cannonball-v03-w32.zip) - OpenGL Rendering: You will also need to install [this](http://www.microsoft.com/download/en/details.aspx?id=5555).
-* [Windows](http://www.massdestruction.co.uk/outrun/cannonball-v03-w32-software_rendering.zip) - Software Rendering: Use if you have compatibility issues with the above build.
+* [Windows & Source Code](https://github.com/djyt/cannonball/releases)
 
 Ports by other people: 
 * [Open Pandora](http://repo.openpandora.org/?page=detail&app=cannonball_ptitseb)
@@ -34,5 +33,5 @@ Ports by other people:
 [[TODO List|TODO]] | [[Helping Out|Helping Out]] |
 
 ***
-Copyright (c) 2012-2014 Chris White.  
+Copyright (c) 2012-2021 Chris White.  
 OutRun is a trademark of the SEGA Corporation. This project is not affiliated with SEGA in any way.
