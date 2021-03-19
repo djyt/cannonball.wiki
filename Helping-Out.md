@@ -1,7 +1,7 @@
 ## Contacting Me
 
 I would be delighted to help and support you with attempts to port Cannonball to another platform.  
-I can be e-mailed here: ![E-Mail](http://www.massdestruction.co.uk/images/email.png)
+Please feel free to use the Discussions area to post anything on-topic.
 
 
 ## Git Branches
