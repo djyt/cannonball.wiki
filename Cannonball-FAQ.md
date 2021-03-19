@@ -2,7 +2,9 @@ Firstly, read the [[Manual|Cannonball Manual]].
 
 ### I found a bug!
 
-Please report it [here](https://github.com/djyt/cannonball/issues). Please do not report bugs related to the non-Windows ports, as I don't maintain these. Please speak with the appropriate port owners. 
+Please report it [here](https://github.com/djyt/cannonball/issues). 
+Please do not report bugs related to the non-Windows ports, as I don't maintain these. Please speak with the appropriate port owners. 
+Feature requests to [Discussions](https://github.com/djyt/cannonball/discussions)please!
 
 ### How do I use my Controller?
 
@@ -17,8 +19,6 @@ Please report it [here](https://github.com/djyt/cannonball/issues). Please do no
 
 ### Can you implement feature X?
 
-Maybe. Some of the best ideas have come from the community. 
-
-However, as this is a hobby project, I tend to be somewhat selfish in how I spend my time on it. It's how I stay interested. I tend to favour features that provide big rewards to all users and am less inclined to spend time fixing issues that affect a specific configuration on a particular platform. (Examples being controller issues, requests for video filters, obscure configuration options etc.) It's not that I don't care about the detail, I do, but time is limited. 
+Maybe. Some of the best ideas have come from the community. Feel free to post in the Discussions forum if you have ideas or suggestions. However, as this is a hobby project, I don't have a huge amount of time to work on it. So please don't be offended if I take a million years to implement something! 
 
 The source code is available so there's nothing to stop anyone implementing features or making changes providing they abide by the license.
