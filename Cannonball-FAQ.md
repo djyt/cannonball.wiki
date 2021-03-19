@@ -3,7 +3,9 @@ Firstly, read the [[Manual|Cannonball Manual]].
 ### I found a bug!
 
 Please report it [here](https://github.com/djyt/cannonball/issues). 
+
 Please do not report bugs related to the non-Windows ports, as I don't maintain these. Please speak with the appropriate port owners. 
+
 Feature requests to [Discussions](https://github.com/djyt/cannonball/discussions)please!
 
 ### How do I use my Controller?
