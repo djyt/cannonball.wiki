@@ -24,6 +24,7 @@ Ports by other people:
 #### Now What?
 
 * Read the [[manual|Cannonball Manual]] to get started.
+* Ask Questions in the [Discussions](https://github.com/djyt/cannonball/discussions) forum.
 
 ***
 
