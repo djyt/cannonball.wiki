@@ -1,7 +1,7 @@
 ## Contacting Me
 
 I would be delighted to help and support you with attempts to port Cannonball to another platform.  
-Please feel free to use the Discussions area to post anything on-topic.
+Please feel free to use the [Discussions](https://github.com/djyt/cannonball/discussions) area to post anything on-topic.
 
 
 ## Git Branches
