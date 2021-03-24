@@ -28,7 +28,7 @@ Ports by other people:
 
 ***
 
-| [Blog](http://reassembler.blogspot.com) |
+| [Blog](http://reassembler.blogspot.com) | [Twitter](https://twitter.com/djyt) |
 [[Manual|Cannonball Manual]] | [[FAQ|Cannonball FAQ]] | 
 [License](https://github.com/djyt/cannonball/blob/master/docs/license.txt) | 
 [[Helping Out|Helping Out]] |
