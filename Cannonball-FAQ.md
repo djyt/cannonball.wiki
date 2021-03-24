@@ -12,7 +12,8 @@ Firstly, read the [[Manual|Cannonball Manual]].
 * Use the cursor keys to navigate the menu and 'Z' to select.
 * Choose **Settings**
 * Choose **Controls**
-* **Gamepad Found** should be displayed in the top left of the screen
+* **Gamepad Found** should be displayed in the top left of the screen. If it isn't then something has gone wrong.
+* Choose **Configure GamePad**
 * Toggle **Analog On** if you have an analog thumb-stick, and/or analog controls for accelerate and brake
 * Choose **Redefine Gamepad** and configure the buttons
 * You can also edit config.xml to configure dead-zones and more advanced options.
