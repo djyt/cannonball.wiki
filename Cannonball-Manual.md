@@ -34,7 +34,8 @@ Some advanced options, like force feedback and music configuration, must be conf
 * Toggle [Fixed Audio ROM](http://reassembler.blogspot.co.uk/2013/01/outrun-original-game-shipped-with.html)
 * High Score Saving
 * Analog and Digital Controllers Supported
-* Force Feedback / Haptic Support (Windows Only)
+* Rumble Support for GamePads
+* Force Feedback / Haptic Support for wheels (Windows Only)
 * Automatic gear change
 * Cheats (No Traffic, Infinite Time)
 * Optional Attract Mode AI Improvements
@@ -52,15 +53,13 @@ Fixes for bugs present in the original game:
 
 ### Digital Controls
 
-Connect joypads, steering wheels and pedals before starting Cannonball. 
-
-The default keys are as follows. You can redefine the keys in the menu. 
+ The default keys are as follows. You can redefine the keys in the menu. 
 
 * Cursors: Steering
 * Z: Accelerate
 * X: Brake
-* Space: Gear Change
-* 5: Insert Coin
+* Space: Gear Change (when Gears are set to manual)
+* 5: Insert Coin (when Freeplay is disabled)
 * 1: Start
 * Shift: Change Camera View
 * F1: Pause
@@ -70,17 +69,34 @@ The default keys are as follows. You can redefine the keys in the menu.
 
 Analog controls are simulated with digital controls. For example, when you press the left key it takes a second or so until the steering wheel is actually at the hard-left position. You can adjust this speed in the settings to make the controls more responsive (or twitchy if you like!) 
 
-### Analog Controls
+### Gamepads
+
+Most common gamepads (XBox 360, Playstation) should be supported out of the box. The default mappings are as follows:
+
+* Left Thumbstick: Wheel
+* Left Trigger: Brake
+* Right Trigger: Accelerate
+* A: Gear Change (when Gears are set to manual)
+* START: Start Button
+* Y: Insert Coin (when Freeplay is disabled)
+* X: Change Camera View
+* BACK: Menu
+
+If your controller does not have analog triggers and sticks, you can switch to *Digital Controls* in Settings -> Controls -> Configure Gamepads.
+
+You can optionally redefine your Gamepad buttons if you aren't content with the defaults.
+
+Supported Gamepads will rumble when you drive off-road or you crash. The rumble code is directly linked to the original Deluxe Upright code which moved the steering column.
+
+### Wheels & More Complex Controllers
 
 Cannonball can also work with analog controllers including racing wheels and pedals.
 
-You can enable analog controls in the Settings -> Controls menu. You should also redefine the gamepad buttons accordingly for start/coin in etc.
-
-There are a few advanced options you might need to edit in the config.xml file. These include which axis the steering and pedals are mapped to. You should be able to check this using the driver software provided with your wheel. It is recommended that each control is mapped to a **separate axis** in your driver software. 
+There are a few advanced options you might need to edit in the config.xml file. These may include which axis the steering and pedals are mapped to if things don't work out of the box. You should be able to check this using the driver software provided with your wheel. It is recommended that each control is mapped to a **separate axis** in your driver software. 
 
 There is a further **zone** setting to denote how much of the turning circle of your wheel should be used. Increasing this value from 0 means less of the turning circle of your wheel will be used. This results in tighter steering.
 
-### Force Feedback
+### Force Feedback (Not to be confused with Rumble)
 
 Cannonball provides support for force feedback devices on Windows only. 
 
@@ -88,7 +104,7 @@ Firstly, some background; the original OutRun arcade machines provide feedback i
 
 * The **mini-upright** offers the most basic feedback. During a crash, or when driving off-road, the end of the steering column is struck repeatedly. This causes the wheel to vibrate outwards in a crude manner.
 
-* The **deluxe upright** is somewhat more sophisticated. The steering assembly is mounted on a moveable layer. This layer, and therefore the steering column, is shifted left and right at varying speeds by a motor. 
+* The **deluxe upright** is somewhat more sophisticated. The steering assembly is mounted on a movable layer. This layer, and therefore the steering column, is shifted left and right at varying speeds by a motor. 
 
 * The **deluxe sitdown** is different yet again. The steering wheel is not connected to a motor mechanism at all. Instead, the entire unit rolls left and right based on your cornering speed, driving off-road and crashing. 
 
@@ -174,8 +190,6 @@ Basic configuration is available through the built in interface.
 Advanced configuration is done by editing [config.xml](https://github.com/djyt/cannonball/blob/master/res/config.xml) manually. 
 
 ### Video Modes
-
-There are two versions of CannonBall. One supports OpenGL Hardware acceleration; the other uses pure software rendering. The software version is compatible with a wider range of graphics cards but is slower as a result.
 
 **Window Modes**
 
