@@ -1,6 +1,6 @@
 ### Background
 
-Both the Nintendo Switch and 3DS versions of OutRun contain new music tracks that can be played in CannonBall. The developer, M2, respectably elected to compose the new music in Sega's Music Markup Language (MML) format. This format is fully compatible with the original arcade hardware, and therefore CannonBall. This is a lovely gesture, when it would have been far easier to simply stream the music from an audio file. 
+Both the Nintendo Switch and 3DS versions of OutRun contain new music tracks that can be played in Cannonball. The developer, M2, respectably elected to compose the new music in Sega's Music Markup Language (MML) format. This format is fully compatible with the original arcade hardware, and therefore Cannonball. This is a lovely gesture, when it would have been far easier to simply stream the music from an audio file. 
 
 _As a side note, if you're interested in the Sega MML format, you will appreciate my [MML Reassembler Toolkit](https://github.com/djyt/mmlr). This enables you to decompile the binary music (from either the arcade machine or Switch) into notation format, edit the notation, and recompile again._
 
@@ -54,4 +54,4 @@ Once the main executable is uncompressed the new music can be found at the follo
 - 0x79b807 Camino A Mi Amor (Version 2)
 - 0x7a2807 Step On Beat (Megadrive Version)
 
-Essentially you want to extract each track to a separate binary. Each binary should be no larger than 32K. The music data binaries you've created can be added to CannonBall via the config.xml file. 
+Essentially you want to extract each track to a separate binary. Each binary should be no larger than 32K. The music data binaries you've created can be added to Cannonball via the config.xml file. Each file should have a ".bin" extension, to ensure Cannonball assumes it's in compiled MML format. 
