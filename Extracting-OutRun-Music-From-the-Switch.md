@@ -56,4 +56,13 @@ Once the main executable is uncompressed the new music can be found at the follo
 
 Each piece of audio data starts with the byte sequence **B9 84** if you want to sanity check you're at the right offset before extracting. 
 
+To help ensure you have extracted the data correctly, I've provided the CRC32 values of the files below. You can use these to verify your data is identical to mine: 
+
+- Cruising Line [**CRC32: 70C83B74**]
+- Camino A Mi Amor (Version 1) [**CRC32: 0056B27D**]
+- Step On Beat (Arcade Version) [**CRC32: 93BBCDAC**]
+- Radiation [**CRC32: 1BAB7DDA**]
+- Camino A Mi Amor (Version 2) [**CRC32: C07D2D50**]
+- Step On Beat (Megadrive Version) [**CRC32: 7DB6F98E**]
+
 Essentially you want to extract each track to a separate binary. Each binary should be no larger than 32K. The music data binaries you've created can be added to Cannonball via the config.xml file. Each file should have a ".bin" extension, to ensure Cannonball assumes it's in compiled MML format. 
