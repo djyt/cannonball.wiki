@@ -29,7 +29,7 @@ Unfortunately, this is not an easy task. There's no way I can automate this lega
 - There are two versions of OutRun for the Switch. Let's call them v1.0 and v1.1.
 - There are two distribution formats. One is NSP format (from the Nintendo E-Store). The second is XCI format (a game card image).
 
-1/ Both formats are encrypted. You will need a copy of your original Nintendo Switch security keys to decrypt the binary distribution file. I used [hactool](https://github.com/SciresM/hactool) for this. This will decrypt the main NSO (Nintendo Switch Executable) and romfs (containing scripts and streaming music in M4A format). 
+1/ Both formats are encrypted. You will need a copy of your original Nintendo Switch security keys to decrypt the binary distribution file. I used [hactool](https://github.com/SciresM/hactool) for this. This will decrypt the **main** NSO (Nintendo Switch Executable) and **romfs** (containing scripts and streaming music in M4A format). 
 
 2/ To extract the contents of **romfs**, I used [nstool](https://github.com/jakcron/nstool). You now have the M4A streaming music, which can be manually converted to a WAV in an audio editor and used in CannonBall if desired. 
 
