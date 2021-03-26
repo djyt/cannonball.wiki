@@ -1,6 +1,6 @@
 ### Background
 
-Both the Nintendo Switch and 3DS versions of OutRun contain audio that can be played in CannonBall. The developer, M2, respectably elected to compose the new music in Sega's Music Markup Language (MML) format. This format is fully compatible with the original arcade hardware, and therefore CannonBall. This is a lovely gesture, when it would have been far easier to simply stream the music from an audio file. 
+Both the Nintendo Switch and 3DS versions of OutRun contain new music tracks that can be played in CannonBall. The developer, M2, respectably elected to compose the new music in Sega's Music Markup Language (MML) format. This format is fully compatible with the original arcade hardware, and therefore CannonBall. This is a lovely gesture, when it would have been far easier to simply stream the music from an audio file. 
 
 As a side note, if you're interested in the Sega MML format you will love my [MML Reassembler Toolkit](https://github.com/djyt/mmlr). This enables you to decompile the binary music (from either the arcade machine or Switch) into notation format, edit the notation, and recompile again. 
 
