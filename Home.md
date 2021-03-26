@@ -11,7 +11,7 @@
 
 #### Downloads
 
-The latest version is 0.32 (March 2021)
+The latest version is 0.33 (March 2021)
 
 * [Windows & Source Code](https://github.com/djyt/cannonball/releases)
 
