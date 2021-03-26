@@ -311,7 +311,7 @@ The fixed file should be placed in the roms subdirectory. It can be toggled usin
 
 ### Custom Audio Tracks
 
-Additional music can be added to Cannonball. This will appear in the music selection menu. You can either add music in streaming WAV format or BIN format ([extracted from the Nintendo 3DS or Switch versions](https://github.com/djyt/cannonball/wiki/Extracting-OutRun-Music-From-the-Switch).
+Additional music can be added to Cannonball. This will appear in the music selection menu. You can either add music in streaming WAV format or BIN format ([extracted from the Nintendo 3DS or Switch versions](https://github.com/djyt/cannonball/wiki/Extracting-OutRun-Music-From-the-Switch)).
 
 ![Screenshot](http://3.bp.blogspot.com/-zl1uefT_KFk/UN-NkDghETI/AAAAAAAAAc0/ZRgJnLtf1fY/s1600/music_customize.png)
 
