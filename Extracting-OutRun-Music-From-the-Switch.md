@@ -54,4 +54,6 @@ Once the main executable is uncompressed the new music can be found at the follo
 - 0x79b807 Camino A Mi Amor (Version 2)
 - 0x7a2807 Step On Beat (Megadrive Version)
 
+Each piece of audio data starts with the byte sequence **B9 84** if you want to sanity check you're at the right offset before extracting. 
+
 Essentially you want to extract each track to a separate binary. Each binary should be no larger than 32K. The music data binaries you've created can be added to Cannonball via the config.xml file. Each file should have a ".bin" extension, to ensure Cannonball assumes it's in compiled MML format. 
