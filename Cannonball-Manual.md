@@ -311,13 +311,13 @@ The fixed file should be placed in the roms subdirectory. It can be toggled usin
 
 ### Custom Audio Tracks
 
-Cannonball can play WAVs instead of using the inbuilt game music. Configure the name of the replacement tracks for full ingame integration! 
+Additional music can be added to Cannonball. This will appear in the music selection menu. You can either add music in streaming WAV format or BIN format ([extracted from the Nintendo 3DS or Switch versions](https://github.com/djyt/cannonball/wiki/Extracting-OutRun-Music-From-the-Switch).
 
 ![Screenshot](http://3.bp.blogspot.com/-zl1uefT_KFk/UN-NkDghETI/AAAAAAAAAc0/ZRgJnLtf1fY/s1600/music_customize.png)
 
 You must edit the config.xml file to configure the music. 
 
-Please note, I do not intend to support additional file formats like MP3. This is a decision to avoid bloating the codebase with third party libraries. Convert your files with a free audio editor like [Audacity](http://audacity.sourceforge.net/).
+Please note, I do not intend to support additional file formats like MP3. This is a decision to avoid bloating the codebase with third party libraries. Convert your files with a free audio editor like [Audacity](http://audacity.sourceforge.net/). I would recommend normalizing WAV files to ensure the volume is consistent. 
 
 ***
  
