@@ -66,3 +66,12 @@ To help ensure you have extracted the data correctly, I've provided the CRC32 va
 - Step On Beat (Megadrive Version): 10,503 bytes [**CRC32: 7DB6F98E**]
 
 Essentially you want to extract each track to a separate binary. Each binary should be no larger than 32K. The music data binaries you've created can be added to Cannonball via the config.xml file. Each file should have a ".bin" extension, to ensure Cannonball assumes it's in compiled MML format. 
+
+***
+
+### Extracting Audio From 3DS
+
+You will need to extract and decrypt the exefs binary from the 3DS game. Once successfully decrypted, the music tracks can be found at the following offsets:
+
+- 0x37bd60 Cruising Line: 24,369 bytes [**CRC32: 70C83B74**]
+- 0x382d60 Camino A Mi Amor: 22,488 bytes [**CRC32: 0056B27D**]
