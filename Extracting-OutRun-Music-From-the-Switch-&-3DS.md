@@ -33,7 +33,7 @@ Unfortunately, this is not an easy task. There's no way I can automate this lega
 
 2/ To extract the contents of **romfs**, I used [nstool](https://github.com/jakcron/nstool). You now have the M4A streaming music, which can be manually converted to a WAV in an audio editor and used in CannonBall if desired. 
 
-3/ The main executable is compressed. I used [nsnsotool](https://github.com/0CBH0/nsnsotool) to decompress it. This contains the binary music data, maybe the most exciting part. 
+3/ The main executable is compressed **exefs/main**. I used [nsnsotool](https://github.com/0CBH0/nsnsotool) to decompress it. This contains the binary music data, maybe the most exciting part. 
 
 Once the main executable is uncompressed the new music can be found at the following offsets:
 
