@@ -19,8 +19,6 @@ Ports by other people:
 * [Open Pandora](http://repo.openpandora.org/?page=detail&app=cannonball_ptitseb)
 * [Android](http://octo-dev.co.uk/projects/octo/outrun/)
 
-...or try a cutdown [Javascript version](http://www.massdestruction.co.uk/cannonball) in your web browser. 
-
 #### Now What?
 
 * Read the [[manual|Cannonball Manual]] to get started.
