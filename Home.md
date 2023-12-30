@@ -15,10 +15,6 @@ The latest version is 0.34 (April 2021)
 
 * [Windows & Source Code](https://github.com/djyt/cannonball/releases)
 
-Ports by other people: 
-* [Open Pandora](http://repo.openpandora.org/?page=detail&app=cannonball_ptitseb)
-* [Android](http://octo-dev.co.uk/projects/octo/outrun/)
-
 #### Now What?
 
 * Read the [[manual|Cannonball Manual]] to get started.
